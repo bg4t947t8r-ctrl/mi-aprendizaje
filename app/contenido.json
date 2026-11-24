@@ -1,76 +1,76 @@
 {
-  "titulo": "Briefing Personal de Aprendizaje para Pedro",
-  "fecha": "2026-11-23",
+  "titulo": "Briefing de Aprendizaje de Pedro",
+  "fecha": "2026-11-24",
   "items": [
     {
       "area": "Dirección empresarial",
-      "titulo": "La gestión del riesgo comercial ante entornos de incertidumbre geopolítica",
-      "por_que": "Como empresario, entender cómo los cambios macroeconómicos y comerciales afectan la cadena de suministro y la estrategia de expansión es vital para no comprometer el capital en momentos de alta volatilidad.",
-      "explicacion": "Recientemente, economías como la de México han avanzado en grupos de trabajo bilaterales con potencias como China y han mantenido conversaciones avanzadas con Estados Unidos para blindar y reconfigurar sus acuerdos comerciales. Para un directivo, esto ilustra cómo las empresas deben operar con un plan de contingencia ante posibles giros arancelarios o logísticos. No basta con mirar el mercado local; la dirección moderna exige anticipar regulaciones y diversificar proveedores para mitigar impactos imprevistos.",
-      "conexion": "Se conecta directamente con la economía global y la capacidad de resiliencia operativa en la cadena de valor.",
-      "pregunta": "¿Qué estrategia principal puede adoptar una empresa para protegerse frente a cambios imprevistos en acuerdos comerciales internacionales?",
+      "titulo": "Reestructuración de pasivos y salud financiera corporativa",
+      "por_que": "Como directivo, entender cómo se gestionan y reestructuran las deudas masivas te ayuda a comprender los límites del apalancamiento y la importancia de la viabilidad a largo plazo.",
+      "explicacion": "Venezuela ha reportado una deuda pública de 237.5 mil millones de dólares como un paso hacia un proceso masivo de reestructuración. En el ámbito empresarial, cuando una entidad acumula compromisos financieros insostenibles, la reestructuración se vuelve inevitable. Esto implica negociar con los acreedores para modificar los plazos, reducir los intereses o incluso condonar parte del principal (quita) a cambio de un plan viable de recuperación.",
+      "conexion": "Se conecta directamente con la gestión de tesorería y el análisis de balances contables en economía.",
+      "pregunta": "¿Qué busca lograr una empresa o país cuando plantea una reestructuración de su deuda con los acreedores?",
       "fuente": "Reuters",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNGQzdEcwdnZKUC05dU4zQWZFRkRKV0tmVTM1d0oxeU5ldlM0Ukk4RVhlZTNPZXZtQ2tGejdIa1V1SEdvLUx5VHJ6dGxDWlhya041NE9MckZkOEFzbjNneGhwMzFDOXhrWGx3c0JFMFg1NnhnaURuYVNpRWRIakNqbWxueHlYeU1zY3ZLYkVtZTVoX1JEV2N0Ug?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakxRRS1xODNKVEMzdlowcjUzd2g4amNoV0JSSzdQc0JEUXg1WWxSbGxOaGhYWDZWSlQzeldBelpvUnpXb3g3bHdMUWd4NWhiZFJRZnEtSWU4TDBXS0Q1Q21CWE9QUkxkT2YxYVI5MzlJNkVJS3FRZ3NuMG90Y0JBMFNKRGEtOEhlOUktTVJwU2hoSHVVVW56NXI0ZlZIOHo3TGt0UTc3VnA4VlV5MGZoTmlfS05qQlpQcWpiUWNtSjI?oc=5"
     },
     {
       "area": "Automatización",
-      "titulo": "De la automatización operativa a la estrategia de datos con IA",
-      "por_que": "Para un perfil de nivel medio-bajo en automatización, comprender que la tecnología no es solo para replicar tareas, sino para gobernar la información, marca la diferencia entre ser eficiente y ser competitivo.",
-      "explicacion": "Los análisis recientes sobre el uso de inteligencia artificial en las organizaciones señalan que a medida que las marcas integran algoritmos avanzados, el control y la gestión de los datos de los consumidores pasan a ser una máxima prioridad empresarial. No se trata únicamente de automatizar flujos de trabajo repetitivos, sino de asegurar que la infraestructura tecnológica capture datos limpios, seguros y útiles para la toma de decisiones estratégicas de la dirección.",
-      "conexion": "Vincula la automatización técnica con la seguridad de la información y la gobernanza de datos.",
-      "pregunta": "¿Por qué se convierte en una prioridad directiva controlar y proteger los datos de los consumidores al implementar inteligencia artificial?",
-      "fuente": "Revista Merca2.0",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSnZXdUFwNHlPWmNqTlRYN3lIUktqcERxbUFkQ3FEb0JhSmVzeWQxWlVqbVBON2lhNlJwZnlHLURWVS0zU2s0VGhNenZEYnVDQ044R0dqeHpSY3YtNjMwN3hYYWxpYS1HNWhUS3RNS01SREtoYzJfVXh5eEtybUU3YXN4RlhVeTFGS1NEd1FWYWUtSW85UGV0RFNWSWw1ZHFqZWFESW9sZ2JERm0tcjFWdThvc0RNR3J3akdqZmU0S2FSOG42TFU0VjFWcWlhQQ?oc=5"
+      "titulo": "La democratización de la tecnología: De la idea a la aplicación funcional mediante IA",
+      "por_que": "La automatización avanzada ya no requiere grandes equipos de desarrollo, lo que permite a los directivos validar prototipos y lanzar productos con agilidad.",
+      "explicacion": "Recientes herramientas orientadas a pequeños negocios, como los constructores basados en IA, permiten transformar una simple idea conceptual directamente en aplicaciones y sitios web funcionales sin escribir código tradicional. Para un empresario, esto significa que la barrera de entrada técnica para automatizar procesos o lanzar canales digitales se ha reducido drásticamente, permitiendo iterar modelos de negocio en cuestión de horas.",
+      "conexion": "Se relaciona con la dirección empresarial al acelerar el tiempo de llegada al mercado (time-to-market).",
+      "pregunta": "¿Cómo impacta la reducción de la barrera técnica en la velocidad con la que un negocio puede probar nuevas ideas en el mercado?",
+      "fuente": "Negocios",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcmoxZFFsdEpOUFIxY3lqRjdWb0dmb3lOLWlMNThRdHZZY3ZtSGVZaUVEc2xUcVJXYW4yMFlmVkduMzkyVW1DTThkTlBMYUxmcVdGVjVuY2tfRnJWMkstSHpSVnN2WHZLdW5wdjV1UzNTbVFWNl9Zb2RndHktcTZnc1VOSl9RbEZqSGlCUXdJTEw3dXdVZGtDbWdycFlnRzhMbDJpeUtJZnBwSEphTEtJeXNvb01WSTg0M1VidHNHQjd2QS1DZExVWGZ2MjBsWVZLR2FDODlHQklBNXc?oc=5"
     },
     {
       "area": "Gestión de equipos",
-      "titulo": "El desarrollo del talento interno mediante la formación continua",
-      "por_que": "Un directivo en desarrollo debe entender que la competitividad de su equipo depende directamente de la actualización constante de sus competencias técnicas y estratégicas.",
-      "explicacion": "Programas recientes enfocados en negocios e industrias ofrecen de forma sistemática formación en innovación, transformación digital e inteligencia artificial para potenciar las capacidades de sus equipos de trabajo. Para un líder, esto demuestra que la gestión de personas no se limita a asignar tareas, sino a diseñar rutas de aprendizaje y desarrollo que permitan al talento adaptarse rápidamente a los cambios del mercado y a las nuevas herramientas tecnológicas.",
-      "conexion": "Conecta la dirección de recursos humanos con la innovación tecnológica y la adaptabilidad organizacional.",
-      "pregunta": "¿Qué rol debe asumir un líder de equipo frente a la necesidad de actualización digital de sus colaboradores?",
-      "fuente": "Ruta N Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcVo5S0ZmSFY4RVJDMGRsVExVUlhYdTd0ZGY3WEVLc0JiVFNOcjFxcHh3MnhsN1Rza0lCbW85bFZMbm9Bdkhsd09YM2gxNl9FVEdiblhaTkYzQ09CZ1Fka0poU29Pa1F3X3pidl8yWUJNNVN4NU55bGNPQ1J4b1BMUlVSYUxTVUNJUmU5WjVZbER2WTdFaDc3V3YxUWhvbHhvdlA2dzdwajI1NnlNTHlYSV9INDgyMnVpVUY0LWpqUVlXbDVwQ2dES2VHcDY4dXZQMHZNOHFlQlFhV1BjWFRxYnplMjFrMi05aFVmS2RsQWk1MG9MenF3Ulo0TdIBiwJBVV95cUxOem9LYTZMQ3JoMzN5OGJZb1ZhRXA2SlZva1ZTNk5qTE9YQjJGaVdlcEJIZVA4QUpJV19vclVraktKUGN2QW1udlI0NExqMFhnZEw3b181NmZMQ1hwWlphVkNBLWtUcXpHUEdfMHlOTk0zV05JR3dZRG44Z1BRaFpPSHFRbjFOekE4eXhsQkp1LUJPT21Zbi1VTzdMcTQxSFNuUlBWak9XQS1LN1B3Vm4wZzdwam0wT0w1c0RiS1JkMUJMd0lmTHFvMklJMFVQS0NyN2F4ZGlTUDJMelZOOUxrMURlYlM5UVVsTngyMVdUcjREeXltaVpoY0IyeUt4VlNfM2hXc19WN0JrNFU?oc=5"
+      "titulo": "El liderazgo adaptable ante la incertidumbre regulatoria y geopolítica",
+      "por_que": "Los directivos deben guiar a sus equipos a pesar de los cambios externos imprevistos, manteniendo la estabilidad operativa y la confianza interna.",
+      "explicacion": "Analizando cómo los líderes gubernamentales y empresariales manejan negociaciones complejas en foros internacionales (como los acuerdos comerciales en curso entre México y Estados Unidos), observamos que la clave radica en la preparación y la comunicación clara. En la gestión de equipos, cuando el entorno exterior es volátil, el líder debe filtrar la incertidumbre externa y traducir la estrategia global en tareas diarias estables para su personal.",
+      "conexion": "Se conecta con la dirección empresarial y la estrategia corporativa.",
+      "pregunta": "¿Cuál es la función principal de un líder frente a la incertidumbre externa que afecta a su equipo de trabajo?",
+      "fuente": "Reuters",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3NIMFlEOTNmNzRFX3lnSlN6Uy11NmF4Xzdubmc2ZkNfeHdZRFFGY2trbjMwWTM0OTdZcFVoNlQzM3RiUHhGV0RQa0ZUcklDOWVSMGJBNDI2TzV3VEV0c2J4ZVVaYkwwTXEzaExkcElWTG9GZ3ZPOUZMX3pIc29iN1EtOEM2V3dETnA4YTFLaTQwZU5qMUFvcmFHMFVqZHlBcENYaUdDeHk0SFYyc2pxNg?oc=5"
     },
     {
       "area": "Economía",
-      "titulo": "El impacto de la inflación y las decisiones de los bancos centrales",
-      "por_que": "Comprender los factores macroeconómicos ayuda a Pedro a anticipar movimientos en los costos de financiación, la inflación y el poder adquisitivo de sus clientes.",
-      "explicacion": "Los análisis económicos recientes sobre las decisiones de los bancos centrales y las tasas de interés muestran cómo la evolución de la inflación y los costos de los energéticos obligan a las autoridades monetarias a mantener pausas o ajustes en sus tipos de referencia. Cuando la inflación se mantiene por encima de los objetivos y los costos de producción aumentan, el panorama económico general se endurece, impactando directamente en la inversión, el empleo y la planificación a medio plazo de cualquier negocio.",
-      "conexion": "Se relaciona con la dirección empresarial al condicionar el costo del dinero y la capacidad de inversión de las empresas.",
-      "pregunta": "¿Cómo afecta una subida o pausa en los tipos de interés de los bancos centrales a la economía real y a las empresas?",
+      "titulo": "El modelo de inflación y los riesgos de aplicar fórmulas obsoletas en la era digital",
+      "por_que": "Comprender la macroeconomía te ayuda a anticipar cómo los bancos centrales reaccionarán ante los cambios en los costos de producción y el consumo.",
+      "explicacion": "Analistas financieros han advertido recientemente que el auge de la inteligencia artificial y la automatización extrema podría romper los modelos tradicionales que usan los bancos centrales (como la Reserva Federal) para medir y predecir la inflación. Tradicionalmente, un aumento en la demanda o en el empleo encendía alarmas inflacionarias; sin embargo, la hiper-eficiencia tecnológica puede reducir drásticamente los costos marginales de producción, alterando la relación clásica entre dinero en circulación y aumento de precios.",
+      "conexion": "Se vincula directamente con la automatización y la fijación de precios en el ámbito empresarial.",
+      "pregunta": "¿Por qué las mejoras tecnológicas masivas podrían desafiar los modelos tradicionales de predicción de la inflación?",
       "fuente": "Economía",
-      "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWUtVdm55SS1CdmQwdUtCYlAzMy1KeDF1N3RkS2t4dkR2MTJaNFVEWjl2UWRxTElGQUllQ0xiZGdjWWk1RlpvcmZXWGpRMkc3d3gzWjdHN0R3QjJXYjZJR0tqd21CdEo5TW9EdVpDTDFNQlI3V2JycTZuMVJHLXEwT0F6NmtYODBiX0xGZVRCOFFDQUxkeVFYVUNMdWNWUTZUMVJkUk5LM1dOMWR2dnQyMGhzb3ZOQWJienNNc1hwRDJTMHV2ZXBCMjFIVUNQQ00zT1B3bWVYQXpkTWNMWmhmYnJrYmZ3WTVWSlpMMnhySkRKT1Q0SU9aekRxYXJCUGhtQ1RoM0hSOHNFZnRH?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON2FGR3VWWV8ycWJxVXFnQ0hUQmoxbDNnRjJ6WmV1ekRvaXBLQW11X2pGM0g1OWlKSlZzNkdQMUZBazdzanFQcnd5UHV0SW5mNmd5dzVjc0k0UHEwOVgxalFlZnRZYlI2Q1pma3U1UFZaVkhyRlQ5bThRckdGLTZrcjRkUkk1cWRibFk4OVBTQlh0STBNLW5Za25RRUMyVDdTTTlMclFyY2hkWll1Rk9DY2t2V24yeUc5aXJvQXFEM1dHLUw1S3N6OTU0VS1vTUExdUpidGRiQkNCQ3pzclE?oc=5"
     },
     {
       "area": "Bolsa y mercados financieros",
-      "titulo": "La volatilidad bursátil y el efecto de los cambios corporativos clave",
-      "por_que": "Para un nivel bajo en mercados financieros, entender cómo noticias corporativas de gran calado mueven las valoraciones ayuda a descifrar la lógica detrás de los movimientos bursátiles.",
-      "explicacion": "Recientemente, los mercados financieros han reaccionado de manera muy volátil a acontecimientos corporativos de gran envergadura, como la restitución de directivos clave en empresas tecnológicas punteras como NVIDIA, provocando fuertes repuntes en sus acciones en cuestión de horas. Este tipo de eventos demuestra que el valor de cotización de una compañía no solo responde a sus resultados financieros trimestrales, sino también a la confianza del mercado en su liderazgo y gobernanza.",
-      "conexion": "Conecta el análisis financiero con la dirección estratégica y la percepción de riesgo en los mercados globales.",
-      "pregunta": "¿Qué factor no financiero suele provocar reacciones inmediatas y fuertes fluctuaciones en el precio de las acciones de una empresa cotizada?",
-      "fuente": "Investing.com España",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSGRVajFCSzd6SXJ1SEM0TVFSRlZTQUEwUnpHYnZodjd3NWFBczFReUZtUjhiNWg0QVM3RHhVNGliTjJCcFRNdkN4WUFVQ01ZZmNlaUdCN2lKZ3BLODBSQk5HSGpBNlMwUTI3NnNud0ZZdUtuSDFpV0dSRzlPWGltOUxWQ1dmaG5sN1J4WDFwcVVLZGJzNllGR0RLLTlfamNOWnQ0VjMzcExoX2RTa085X0NPdU05RjU2TDYwVG1wUWt4dzFN?oc=5"
+      "titulo": "El papel del liderazgo corporativo en la valoración bursátil",
+      "por_que": "Estudiar a los grandes referentes del mercado ayuda a comprender cómo la visión estratégica de un CEO influye en la confianza de los inversores.",
+      "explicacion": "Observando el dinamismo de empresas tecnológicas líderes y sus directivos (como Jensen Huang en Nvidia), los mercados demuestran que la capacidad de anticiparse a los cambios tecnológicos masivos genera una prima de valoración muy alta en bolsa. Los inversores no compran solo los resultados presentes de una compañía, sino la certidumbre sobre su capacidad de ejecución futura frente a entornos competitivos complejos.",
+      "conexion": "Se conecta con la dirección empresarial y la economía global.",
+      "pregunta": "¿Qué evalúan principalmente los inversores en bolsa cuando analizan el liderazgo de una empresa tecnológica?",
+      "fuente": "BBC",
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94VWdzLXl3VUx1a09Dd0ppSkRjbUhJQlBZaWlrTEM1QzdwamZ4dVd3NjNxSTNlWTVtZXZpWW5CXzhNc3ZrUjNEbFhIa3F5RGFMbVlyMXV4c0tOSzNa0gFiQVVfeXFMT3BDWlNFRlBKdHF1LThpb1JMM2RzLU1QYVFzV2RYUDdzOU4yZmlxWkQwa3BRM3NOSk1SUlRfa2JhNGpOd2NrNWtOWlVaZDAxQnAwTHlvSzJQbU1aZHFNaktOVUE?oc=5"
     },
     {
       "area": "Motociclismo y mecánica",
-      "titulo": "Evolución técnica de los sistemas de propulsión y motores auxiliares",
-      "por_que": "Familiarizarse con la ingeniería de motores compactos y sistemas de transmisión ayuda a desarrollar un pensamiento mecánico aplicable a cualquier maquinaria y vehículo.",
-      "explicacion": "En el sector de la movilidad y la mecánica ligera, la introducción constante de nuevos motores de buje y sistemas de asistencia eléctrica —como los desarrollados por marcas industriales y de automoción— refleja una búsqueda constante de eficiencia, reducción de peso y optimización del espacio. Estos sistemas integran la electrónica con la mecánica pura, permitiendo que componentes pequeños entreguen un par motor elevado de forma controlada y eficiente.",
-      "conexion": "Se conecta con la automatización industrial al aplicar principios similares de control de potencia y eficiencia energética.",
-      "pregunta": "¿Qué ventaja principal aporta la integración de motores compactos en el diseño de sistemas de movilidad ligera?",
-      "fuente": "Mundo Deportivo",
+      "titulo": "Evolución de los sistemas de propulsión: El motor de buje frente al motor central",
+      "por_que": "Conocer los fundamentos mecánicos de los sistemas de tracción eléctrica amplía tu criterio técnico sobre el diseño de vehículos ligeros.",
+      "explicacion": "En el sector de la movilidad eléctrica ligera (como las e-bikes modernas que incorporan desarrollos de fabricantes como Bosch), se está popularizando el motor de buje frente al tradicional motor central. El motor de buje se integra directamente en el centro de la rueda (la llanta), transmitiendo la fuerza de forma directa al suelo sin pasar por la cadena ni por los engranajes de la transmisión. Esto reduce el desgaste mecánico de la cadena y simplifica el chasis, aunque cambia el reparto de pesos en comparación con un motor central ubicado en el eje del pedalier.",
+      "conexion": "Se conecta con la automatización y la ingeniería mecánica aplicada a la movilidad.",
+      "pregunta": "¿Cuál es la principal diferencia de ubicación y transmisión de fuerza entre un motor de buje y un motor central?",
+      "fuente": "Motociclismo",
       "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3MwMWx0TUJTTjFjYW5EOE1lY1lmVm91bm5NQk5YRzFFbWl6cTlWRTdrN2NWQy1MLTFaN2RGblFpZTdFcjZBak9rLU1RbjRYQXREV1lNWjJsSm00OW9lVnNrcTA4RG5FTnJiQ05pcDRqMHU2ZGQtVGRGRkNYN0R0dVpLRVNISGhwbFlyT0F4WGFIUjRxNDJqY05MYUItMk9JTWlfa1kyb0TSAbYBQVVfeXFMTmVnT0hPZEw5cWpMazE3Z1NGWEYtQ1hVSEluS3FlSDdpNTRTVF9Jd1JORWVTSTlua1pWSVk5R08xSkxSZzZLVk81RTNJMFhjbU9KTjlxeEVVWW5LMHAybHFINDBHS09tbkJKQzJPeTRKdDZvQ3hzTm11bWNBNmxYNHJRV3lPWWhmd0hjSmJwY29QM1Q1czRfRDFHQ3BvV0xyVWRYZm9GLWhaaXhrYUl2R1JIN0VSNnc?oc=5"
     },
     {
       "area": "Cultura general",
-      "titulo": "La conservación de alimentos a través de la historia: el ingenio del pan duradero",
-      "por_que": "Ampliar la cultura general con soluciones tradicionales demuestra cómo el ingenio humano ha superado históricamente los retos de la supervivencia y la logística.",
-      "explicacion": "A lo largo de la historia, las diferentes culturas han desarrollado técnicas ingeniosas para preservar alimentos básicos durante largos periodos sin refrigeración. Un ejemplo fascinante es el 'friselle', un tipo de pan tradicional italiano sometido a un doble horneado que elimina la humedad por completo, permitiendo que se conserve comestible durante un año entero con solo rehidratarlo antes de consumir. Este tipo de innovaciones ancestrales muestran cómo la limitación técnica impulsó soluciones de almacenamiento muy eficientes mucho antes de la era industrial.",
-      "conexion": "Se conecta con la gestión logística y la cadena de suministro al estudiar métodos de conservación y durabilidad de productos.",
-      "pregunta": "¿Qué principio físico o técnico básico utilizaban alimentos tradicionales como el friselle para lograr una conservación prolongada?",
+      "titulo": "El impacto histórico y social de la persistencia del narcotráfico y los acuerdos de paz",
+      "por_que": "Desarrollar una perspectiva sociopolítica amplia permite entender los desafíos estructurales que enfrentan las economías de América Latina.",
+      "explicacion": "Al cumplirse una década de hitos clave como los acuerdos de paz en Colombia, el análisis sociopolítico demuestra que la firma de un tratado formal entre Estados y actores armados es solo el primer paso. La persistencia de economías ilícitas complejas evidencia que sin un fortalecimiento institucional profundo, presencia estatal efectiva y alternativas económicas viables en las regiones vulnerables, los problemas de seguridad tienden a mutar en lugar de desaparecer.",
+      "conexion": "Se vincula con la economía regional y la gobernanza empresarial en contextos complejos.",
+      "pregunta": "¿Por qué un acuerdo de paz formal no es suficiente por sí solo para erradicar la violencia ligada a economías ilícitas?",
       "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Q1JWWVVtb0VtVEUyeDhGTUNVYXlKZmpSdnVqSXc5dFhqeVdVandKSHFlM3F2cVl5LWJCWnE1ZFUwaEc1MXV6c3JWUjBBZklRVUYxajNHRDFEc1hB0gFiQVVfeXFMTUlhMG1LWUF4X3Y5eDdmbEpEaHBKZ2FhaW9VMGJCS29zMTY2Z1BySGJsOE1BdU5TSWZBNENxRFB1QWhwT1lobVBwM2VqR3lPSm5oLWxRdEpyWnp4RVBPMjl5cVE?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MV3ItTVc5VmhCa3dHb1VONmRiSTJiQ1d6VmhGTF9zajBhY3habmpuV19TV28zMk5IeUNtU1dNdDgwNHhDeVFKZkF0WGNfMFVwNUZiRll1NzBkNHBf0gFiQVVfeXFMT1hDSEpVMnBPajMwN1I5d2dnN0NWUXJLWVU3NnY5XzZNNE5MamtZSzJuaUp1TE9KNUZNSUROQkdIUkh3b0FHcHZWNUNwU3pLY2N6Xy1oaDhFZlEwWGJDTm1IR2c?oc=5"
     }
   ]
 }
