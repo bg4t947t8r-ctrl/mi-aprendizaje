@@ -1,76 +1,76 @@
 {
   "titulo": "Briefing Personal de Aprendizaje para Pedro",
-  "fecha": "2026-11-25",
+  "fecha": "2026-11-26",
   "items": [
     {
       "area": "Dirección empresarial",
-      "titulo": "Gestión de riesgos ante pasivos masivos y reestructuraciones",
-      "por_que": "Como directivo, entender cómo las grandes organizaciones y economías abordan enormes deudas y reestructuraciones te ayuda a evaluar el apalancamiento y el riesgo en tu propia empresa.",
-      "explicacion": "Recientemente se ha analizado que, a pesar de la recepción positiva de datos económicos, existe un gigantesco test de deuda de 237 mil millones de dólares en el caso de Venezuela. En el ámbito empresarial, esto enseña que un volumen masivo de pasivos requiere una estrategia de reestructuración sumamente rigurosa y transparencia de datos. Para un director, acumular deuda sin una hoja de ruta clara de flujo de caja y viabilidad operativa es la antesala de una crisis de insolvencia.",
-      "conexion": "Se conecta directamente con la gestión de tesorería y el análisis de la estructura de capital en economía.",
-      "pregunta": "¿Qué elemento financiero es crítico revisar antes de asumir un nivel elevado de endeudamiento para escalar un negocio?",
+      "titulo": "Productividad y gobernanza como bases del crecimiento empresarial",
+      "por_que": "Para entender cómo estructurar una empresa sólida que pueda escalar sin colapsar ante los cambios del entorno.",
+      "explicacion": "Un reciente análisis sobre el entorno de negocios destaca que la combinación de productividad operativa y una gobernanza clara son los pilares fundamentales para el éxito a mediano plazo. En la dirección empresarial, no basta con vender más; es indispensable diseñar procesos internos eficientes y establecer reglas de decisión transparentes. Cuando una empresa carece de gobernanza, los directivos se convierten en cuellos de botella porque cualquier decisión menor requiere su aprobación directa, limitando la agilidad y desmotivando al talento.",
+      "conexion": "Se conecta directamente con la gestión de equipos, ya que una gobernanza clara define las responsabilidades y autonomía de cada colaborador.",
+      "pregunta": "¿Qué es la gobernanza en una empresa y por qué evita que el director sea un cuello de botella?",
+      "fuente": "Mexico Business News",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd29OenF6X3k2UXRscXZQV2NkV3VLYXhoRTFtUmxvNFNVdFhMZjdDdGNvb2VLWTJETzJlV0RQZ18xaHR3WXRHUEowNzVRb3lXYy0yUXRMTFZfNU85QXgzTEJPVnFVbXk2S0dwWG0ybEJIWmd6eVBhR2U3SHZrNTlIRFIzdktJMDRfeDc5S0JWTmVLNC1IVHRILTdNUW5kNlFBSTIwMEhB?oc=5"
+    },
+    {
+      "area": "Automatización",
+      "titulo": "Casos de éxito en IA para directivos: de la teoría a la práctica",
+      "por_que": "Para conocer cómo otras empresas están integrando la inteligencia artificial de forma rentable y evitar inversiones a ciegas.",
+      "explicacion": "Durante el séptimo AI Directors Congress, más de 130 directivos analizaron casos reales de aplicación de inteligencia artificial en entornos corporativos. El aprendizaje clave para un empresario es que la automatización avanzada mediante IA no debe verse como un proyecto tecnológico aislado, sino como una herramienta para transformar procesos repetitivos en flujos autónomos. El error común es comprar software costoso sin haber mapeado previamente qué cuellos de botella operativos reales se busca resolver.",
+      "conexion": "Relacionado con la dirección empresarial al evaluar el Retorno de Inversión (ROI) en tecnología.",
+      "pregunta": "¿Cuál debe ser el enfoque principal antes de implementar una herramienta de IA en una empresa?",
+      "fuente": "Notimérica",
+      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSWJmM216TDZPeHpnb3NYMk5IUzNiU1lGY1lKM09GUGh1c1ViN201NTBDeWJ1VGY4Mll3TE5ubVpDaGh2Z2VTQUY5RnJHekxxeHBPaFFlR082S0xWYmtlaEpjVEV6MGQ5ZW1NQzAtNHJKNFByd3l6Zk5uQ1VUcnhpRUJmUFZ5X05FZTlpWlhKU2V6cVlKRW1QSzFPd0JfbDhVTmdOY0pGTUQwdWM2RmV3a1NlM0k3NHdfWkRMb2V5d1EzZUwtWUpHeHZ1RVg3VHhxME9QaTlNN3VkU18xM09iY2RKTzVCRDBMdkpWZnJVUE9ObUU1MEdwM2hLZzFhZHg0NXAteg?oc=5"
+    },
+    {
+      "area": "Gestión de equipos",
+      "titulo": "Reconocimiento y su impacto en la cohesión organizacional",
+      "por_que": "Un equipo motivado y valorado correctamente reduce la rotación de personal y mejora la calidad del trabajo diario.",
+      "explicacion": "Tomando como inspiración eventos recientes donde se homenajea públicamente el esfuerzo y los logros de equipos destacados meses después de sus hazañas, el principio aplicable a las empresas es la constancia en el reconocimiento. A menudo, los directivos solo señalan los errores y dan por sentados los aciertos. El reconocimiento genuino y específico refuerza las conductas positivas deseadas y construye un sentido de pertenencia sólido dentro de la organización.",
+      "conexion": "Conecta con la cultura empresarial y el liderazgo efectivo.",
+      "pregunta": "¿Por qué es un error directivo dar por sentado el buen trabajo y no reconocerlo de forma oportuna?",
+      "fuente": "AP News",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWmo1NHV3OVFJT0VRaXdobVVMOC0xOURJQkhRd25ZU3BTYlpjMFlvc2Q5ckhGa0NkV2N3VS11TzduekxYOGk4NThxM3Q2S1hmN2F3dHBQMjliaUtzQTRXWWp0X1pGVlFORVZzUUlYckwzbFN2emNvM0E1YjI4eWRNdllIbVYyU0lXY21FQ2Y2Ujd1ZV9NUWF6V1pkSnAxWjF0ZlFPQm8xT0Y2UXVyMDFjb2FxNWFWZVk?oc=5"
+    },
+    {
+      "area": "Economía",
+      "titulo": "El impacto del riesgo de deuda soberana en la inversión privada",
+      "por_que": "Para comprender cómo la salud financiera de los países y las grandes obligaciones de deuda influyen en la confianza de los mercados y las oportunidades comerciales.",
+      "explicacion": "Informes recientes sobre economías en proceso de reestructuración y pruebas de deuda millonarias muestran cómo el endeudamiento excesivo condiciona el crecimiento macroeconómico. Para un empresario, entender este fenómeno es vital porque la deuda pública elevada suele traducirse en mayor presión fiscal, menor acceso a crédito comercial o inestabilidad cambiaria, afectando directamente la planificación financiera a largo plazo de cualquier negocio.",
+      "conexion": "Conecta con los mercados financieros y la evaluación del riesgo país al invertir o expandir operaciones.",
+      "pregunta": "¿Cómo puede afectar la alta deuda soberana o pública a las operaciones de una empresa privada?",
       "fuente": "Reuters",
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnBhS2YxRk5nTjRFbDJON0ROb19SVEYzc2dGYUpnb0ozdzV0Y2p2eHRjMVlYd3p3M09lam1qTHN2dkNhVDhsZmVvNUE3NXg3dFlCOWh4NUNzVXNqUmt4LVBDRFNCdDNGdlU0ak9hVTY1c1J4VXJ4a2stZndwbzE3b2QxLWxjMlJydmNkUlJDTTRDTmdDV21PS2hraVRUT0pLM29OLXJtZV9kaVhqTWlRc2tWM25tMFdNUnR0RXU3TQ?oc=5"
     },
     {
-      "area": "Automatización",
-      "titulo": "De la automatización artificial a la integración industrial física",
-      "por_que": "La automatización va más allá de software de oficina; entender su salto al entorno físico te permite identificar oportunidades de eficiencia operativa en procesos industriales o logísticos.",
-      "explicacion": "Artículos recientes destacan cómo soluciones innovadoras buscan llevar la inteligencia artificial de lo puramente virtual a un plano industrial y físico ('Take AI From Artificial to Industrial'). Para un empresario de nivel medio-bajo en automatización, esto significa que el verdadero retorno de inversión tecnológico ocurre cuando los sistemas automatizados interactúan con el mundo real, reduciendo errores humanos en líneas de producción, inventarios o flujos de trabajo físicos.",
-      "conexion": "Vinculado con la transformación digital y la adopción de tecnologías operativas en pymes.",
-      "pregunta": "¿Cuál es la principal diferencia entre automatizar un proceso digital y automatizar uno en el entorno físico industrial?",
-      "fuente": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZFdPR0puZWJrT1dMeVN2TUdQME1hSGRFYndEazdKbFc1bG1JZWFER2k5RTVBYWFlLTRCdEVjTUhQWTFaczFTdXEzajdvQU5hSFVmdlhSdGRSLVhCUVVwTzluT214QU5DcUxsMEVfRU00U1VHRllkZWZoVzM0dHNuRmdEeTlsQ3JkQXI4cTVnTFZlaDhKcjI2Uk1FVUZ2NW01QjFHX2t4elg?oc=5"
-    },
-    {
-      "area": "Gestión de equipos",
-      "titulo": "Inversión en talento y coinversión local en proyectos conjuntos",
-      "por_que": "Como directivo, la capacidad de atraer socios estratégicos y alinear incentivos con equipos locales determina el éxito de la expansión de cualquier negocio.",
-      "explicacion": "Empresas internacionales como Eni y Repsol han anunciado inversiones millonarias en empresas conjuntas (joint ventures) en Venezuela. Desde la perspectiva de la gestión de equipos y dirección, una joint venture requiere alinear culturas organizacionales distintas, unificar criterios de liderazgo y asegurar que los equipos locales y expatriados compartan los mismos objetivos operativos y de cumplimiento.",
-      "conexion": "Conecta la dirección estratégica con la gobernanza y la colaboración intercultural en equipos de trabajo.",
-      "pregunta": "¿Qué desafío principal surge al liderar un equipo dentro de una empresa conjunta formada por dos culturas corporativas diferentes?",
-      "fuente": "Reuters",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnRsMHJNUEp3QjFnV25pWHpLeTZod1BaZjY3LTYtdzB5LWdNbFBLVkZtTFJkWTZDNkg0NGpRVkZHazhmQ0JXdUd2M3UtM1c4R3Z2bWI3VDBSWUhqZWNyZWJfUW56WmtpbWR0M3d4ZHJ0c1lvenI3b0VWd1RIdTJZZHNvRjFVY1poMXZ0ZDhiQmFlY0Q4UVZUd3RXRmJwYWVnZ0E?oc=5"
-    },
-    {
-      "area": "Economía",
-      "titulo": "Modelos económicos e inflación impulsados por disrupciones tecnológicas",
-      "por_que": "Entender cómo la macroeconomía y los bancos centrales reaccionan ante cambios estructurales te protege contra sorpresas inflacionarias en tu estructura de costos.",
-      "explicacion": "Analistas financieros han advertido que la irrupción acelerada de tecnologías como la inteligencia artificial podría romper los modelos tradicionales de predicción de inflación utilizados por los bancos centrales. Para un empresario, esto implica que las fórmulas estáticas de costos y precios ya no son infalibles; la economía global actual experimenta variables disruptivas que alteran la oferta, la demanda y el valor de los insumos de forma imprevista.",
-      "conexion": "Relacionado con la fijación de precios estratégica y la planificación financiera a medio plazo.",
-      "pregunta": "¿Por qué un avance tecnológico disruptivo puede hacer que los modelos económicos tradicionales de inflación fallen?",
-      "fuente": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON2FGR3VWWV8ycWJxVXFnQ0hUQmoxbDNnRjJ6WmV1ekRvaXBLQW11X2pGM0g1OWlKSlZzNkdQMUZBazdzanFQcnd5UHV0SW5mNmd5dzVjc0k0UHEwOVgxalFlZnRZYlI2Q1pma3U1UFZaVkhyRlQ5bThRckdGLTZrcjRkUkk1cWRibFk4OVBTQlh0STBNLW5Za25RRUMyVDdTTTlMclFyY2hkWll1Rk9DY2t2V24yeUc5aXJvQXFEM1dHLUw1S3N6OTU0VS1vTUExdUpidGRiQkNCQ3pzclE?oc=5"
-    },
-    {
       "area": "Bolsa y mercados financieros",
-      "titulo": "La expansión de los mercados privados y ofertas públicas de empresas tecnológicas",
-      "por_que": "Comprender cómo operan los mercados financieros y las nuevas salidas a bolsa te da perspectiva sobre dónde se mueve el capital global de riesgo.",
-      "explicacion": "Los mercados financieros recientes observan la incorporación de nuevas ofertas públicas de empresas de tecnología puntera (como el caso de la inclusión de acciones de firmas de IA tras su salida a bolsa). En términos de mercado, una salida a bolsa (IPO) representa el momento en que una empresa pasa de financiarse en mercados privados a captar capital público, cambiando drásticamente su exigencia de transparencia y rendición de cuentas trimestrales.",
-      "conexion": "Conectado con las fuentes de financiación corporativa y el análisis del ciclo de vida empresarial.",
-      "pregunta": "¿Qué implicación principal tiene para una empresa pasar de financiarse en mercados privados a cotizar en bolsa?",
-      "fuente": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSDVJNHFuVV9NNVM1UnpvZ3Ayck9MQlZISFQxclc3Y21Fb3BkS2FzMkFzQ0RmRU5pa052YzZ4eEF5YlA4TU5OeTlKcTB4WEY2OGZ3Uk1pSjR2Mmt6V003NF9fenlqQkRHbFczRVV0NUJzQXRzNW5vN3llOFQ5WXR3bzY5QkJXUTR6NDFVU09DNHZLcksxc194Y25ubkNYX0UwN0JmNkxBSmJua3BodGpGX0V2V2wza19IUUNoUnhQT0FmN2MxUl9ybEhPbVhpbFY5eDZ2VQ?oc=5"
+      "titulo": "El efecto de las expectativas sectoriales en la cotización bursátil",
+      "por_que": "Para aprender a interpretar por qué reaccionan los mercados ante anuncios de infraestructura, energía o grandes acuerdos comerciales.",
+      "explicacion": "Acciones de empresas del sector energético como Siemens Energy han registrado alzas bursátiles tras anunciarse nuevos acuerdos en mercados emergentes. En los mercados financieros, los precios no reflejan únicamente los beneficios pasados de una compañía, sino las expectativas futuras de crecimiento descontadas en el presente. Analizar esto ayuda a entender que los inversores compran perspectivas y escenarios futuros más que balances históricos.",
+      "conexion": "Se relaciona con la economía y la geopolítica, ya que los acuerdos comerciales internacionales mueven capitales bursátiles.",
+      "pregunta": "Según la lógica de los mercados financieros, ¿qué es lo que principalmente descuenta el precio de una acción ante una noticia?",
+      "fuente": "Investing.com España",
+      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWnVVeEw4QXVqN2NIVWg4VmRoam5yc2E3V2Fma3c0aGpjanlsOThlcVVlSkp6TjZ6cDg2LXFtZ0RGVHlwZjZqUDQ5eHRXX3pqaE9TRTlnVFc3OEg3WkZMQ0VZUUZrNTZfOFhMdUYzS1FVREtYc2w3WWhVM3Bvcy1xVG9jRmw2WHdCT29uMlJFbU44LVBRVVhLX3pvWlctcWpPR3pURlFRZ3JGSVlxSEN2R3hfUlFtejdyVzJDc2dKT1RTV09rOVRXZVVFUG5SVDBa?oc=5"
     },
     {
       "area": "Motociclismo y mecánica",
-      "titulo": "Interpretación técnica: Par motor frente a potencia máxima",
-      "por_que": "Entender la diferencia entre par motor y potencia te ayuda a comprender la física fundamental de cualquier vehículo con motor térmico o eléctrico.",
-      "explicacion": "En el análisis técnico de motores y vehículos, es común confundir potencia y par motor. El par motor (medido en Nm) es la fuerza de giro pura que es capaz de entregar el motor desde parado, lo que determina la aceleración inicial y la capacidad de arrastre. La potencia (medida en CV o kW), en cambio, combina esa fuerza con la velocidad a la que gira el motor, determinando la velocidad máxima. Para alguien con conocimientos bajos en mecánica, imagina el par como la fuerza de tus piernas al arrancar una bicicleta cuesta arriba en una marcha dura, y la potencia como tu capacidad de mantener alta velocidad pedaleando rápido en el plano.",
-      "conexion": "Se conecta con la física aplicada y la eficiencia en la transmisión de energía mecánica.",
-      "pregunta": "¿Qué magnitud mecánica (par o potencia) define principalmente la fuerza de empuje inicial de un motor desde parado?",
+      "titulo": "Interpretación de cifras en motores eléctricos: Potencia frente a Par Motor",
+      "por_que": "Para dominar conceptos técnicos fundamentales sobre propulsión y rendimiento, útiles tanto para entender vehículos como maquinaria industrial.",
+      "explicacion": "Al analizar la creciente oferta de motores eléctricos en bicis y vehículos ligeros, las marcas destacan dos métricas principales: los vatios de potencia y los newton-metro (Nm) de par motor. Para alguien con conocimientos básicos, es clave distinguir ambos: la potencia (W o CV) indica la capacidad de trabajar rápido a altas revoluciones (velocidad punta), mientras que el par motor (Nm) es la fuerza de giro instantánea, responsable de arrancar con fuerza en pendientes o mover carga pesada desde parado.",
+      "conexion": "Conecta con la automatización industrial, donde los motores eléctricos y actuadores se rigen por los mismos principios físicos de par y potencia.",
+      "pregunta": "¿Cuál es la diferencia práctica principal entre la potencia de un motor y su par motor (Nm)?",
       "fuente": "TodoMountainBike",
       "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0tVdmVRN1B5UVRFbE1oeDRIczJyNjZTUkItWjBia1dQRXFyS0M1QlByMlZRb0c2bFFJV0oxdXk4dGZvMEZsNXlJQlBLdWFUUVo2TGdycUtoT3d1Yko1TFFhSlI5Yjh0SzluN1hzbmQta2RSMm5aaGFEbHdTbWRfSmdjMTZYWThIWWhvSXBQZG1zekJ6cUNKLXI4SF8zMlJ2Z1ZwdW52YUdETTF3UmJqQ1JEeGVXRVJTZzAwNW9zSWJQRkF4?oc=5"
     },
     {
       "area": "Cultura general",
-      "titulo": "Geopolítica regional y la influencia de potencias en América Latina",
-      "por_que": "Desarrollar una cultura general amplia incluye comprender las dinámicas geopolíticas y comerciales que configuran el tablero internacional actual.",
-      "explicacion": "Informes recientes de medios globales analizan cómo distintas potencias mundiales, como Estados Unidos y China, mantienen un pulso constante por la influencia económica, comercial y diplomática en América Latina. Este fenómeno no es meramente político; reconfigura cadenas de suministro, acuerdos arancelarios, inversiones en infraestructura y oportunidades de negocio transfronterizas para cualquier empresario de la región.",
-      "conexion": "Vinculado con la economía internacional, la historia contemporánea y la estrategia comercial global.",
-      "pregunta": "¿De qué manera la rivalidad geopolítica entre grandes potencias en América Latina puede impactar el comercio exterior de una empresa local?",
+      "titulo": "El modelo económico y comercial de China en América Latina",
+      "por_que": "Para ampliar la visión global sobre cómo las potencias asiáticas expanden su influencia industrial y comercial más allá de sus fronteras.",
+      "explicacion": "Analistas internacionales señalan cómo economías como la brasileña se han transformado en auténticos laboratorios de prueba para la expansión de empresas tecnológicas y automotrices chinas en América Latina. Comprender este fenómeno requiere mirar la geopolítica comercial global: las naciones asiáticas buscan diversificar mercados ante barreras en Occidente, utilizando inversión directa en manufactura local para asegurar cadenas de suministro y cuotas de mercado a largo plazo.",
+      "conexion": "Conecta con la economía global y la estrategia de expansión empresarial internacional.",
+      "pregunta": "¿Qué objetivo estratégico persiguen las empresas chinas al establecer centros de producción y laboratorios comerciales en América Latina?",
       "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ScFd4TlpfbTIxMTFOOVNha0k4dXdnUk1HUnlYMzJWOF9zZ1FLY2p2cWtIZUJYd1pmWGRGd2Z0dENNc085RXpod05wR2dpODRqb0sxclRsR0sxWnUw0gFiQVVfeXFMTkZPVVA0bXlIbk9lZkN0b0N0WFVVQ3VMTzRZNEFaZlhFMktVM09RU0VROTNmQzRpUU9PQXZsRy0yV3lZRmdKT0o3d1d0VmllSG42dVdEMFR0MHRyZFQtdEhJR2c?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMUTd3NzI1SndRaW9pZTNuOEJkV3RiSy1sR3EwTWJ0LTVtVXpWcjBVZDJPOEpQUUEwYzBIMTZReTdEOWJmMkxvbkNyeGtmNGZmS2ppYy1YU19TXzVC0gFiQVVfeXFMT1BtNWFTcUVfYUI1UnAxSENaUTliM1hvZW9NTDJDNkpEN1pGbU9aQWhtQjQ5OExNc2dVeDhqY3dDNnBGWWxlVTlKTEpIeDFrWnhDX3dUY3RvY282dVE0cVIySlE?oc=5"
     }
   ]
 }
