@@ -1,76 +1,76 @@
 {
   "titulo": "Briefing Personal de Aprendizaje para Pedro",
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "items": [
     {
       "area": "Dirección empresarial",
-      "titulo": "Las lecciones del caso Theranos: el peligro de la métrica de vanidad y el control absoluto",
-      "por_que": "Como directivo, aprender de los mayores fraudes corporativos ayuda a establecer límites éticos sólidos y a entender por qué la presión excesiva destruye la cultura empresarial.",
-      "explicacion": "El caso de Theranos y Elizabeth Holmes, expuesto por exempleados como Erika Cheung, muestra cómo una startup puede sostenerse sobre promesas falsas cuando se prioriza el bombo mediático frente a la validación técnica real. El concepto clave a aprender es el peligro de confundir el crecimiento cosmético con el valor real del negocio, y cómo la falta de transparencia interna corrompe la toma de decisiones.",
-      "conexion": "Se conecta con el modelo mental de sesgo de confirmación y la importancia de fomentar la disidencia interna en la dirección de equipos.",
-      "pregunta": "¿Qué ocurre a largo plazo cuando la dirección premia la narrativa comercial por encima de la viabilidad técnica?",
+      "titulo": "Estrategias de supervivencia y resiliencia institucional en entornos divididos",
+      "por_que": "Como directivo, entender cómo los líderes navegan contextos de alta incertidumbre, polarización y presión externa es clave para tomar decisiones estratégicas firmes sin perder el rumbo.",
+      "explicacion": "Tomando como referencia el contexto de las elecciones en España donde los líderes políticos buscan constantemente consolidar su posición en escenarios complejos, en dirección empresarial esto se traduce en la capacidad de adaptación y supervivencia. Una empresa no solo debe ser eficiente en momentos de bonanza, sino poseer resiliencia estructural para reaccionar ante cambios drásticos de mercado o crisis reputacionales. La clave directiva radica en alinear la visión a largo plazo con la agilidad táctica diaria.",
+      "conexion": "Se conecta directamente con la gestión de equipos, ya que mantener la estabilidad interna y la motivación del talento durante una crisis externa requiere un liderazgo comunicativo y transparente.",
+      "pregunta": "¿Cuál es la diferencia principal entre la adaptación táctica a corto plazo y la resiliencia estratégica a largo plazo en una empresa?",
       "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05XzRvVngwdHl2Ml93SEQxWUZzRXVTNWE0cjFKTjhwWlloX0JWcVc4TEtzdmdBQkV5V0dvQnl1S1JVNVJ5WnJDQU1Ecmt3blZObndGbGFaa1hHSmZv0gFiQVVfeXFMTHRBbC1vUXIySFBFNmgyLVp2blBLWFB3eE5EaUVzUzNsWVRnYmE2LWRtTHBHV05RY3VENzFUTW9NRlJ2RmlCVVMzSURvRDFyaWVHOUhWdERoTW5IQnFYQ3FhTVE?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qMHdCeExESmxHT3Fia2tRVVJqSFIwVm5YQmlKWkVPYUhGUVVLY2w5eGFUcGhBRUZKQ1hGZ09pc1BNMGREWWpvdGFIMmJYR2JNaVFJTHl1OTJLMzRv0gFiQVVfeXFMTlBKajFSV2VsZ01ic2gtR0VWRVFEZ0NhOFNwX0RXY0RsSEh2eGVjMVQ0R05pZEZaTHUyejlOX0czX1VRLTlOZ0o2Tk9YOERBU0xzMkNrWF9adndUYmxIX2c4akE?oc=5"
     },
     {
       "area": "Automatización",
-      "titulo": "Inteligencia propietaria: cómo estructurar y proteger los datos en procesos automatizados",
-      "por_que": "Para automatizar operaciones de forma eficiente, no basta con usar herramientas genéricas; se debe entender cómo la tecnología propia aporta ventajas competitivas sostenibles.",
-      "explicacion": "A partir de las estrategias de adopción tecnológica corporativa, analizamos el concepto de 'inteligencia propietaria'. Muchas empresas implementan automatizaciones sin proteger sus procesos clave ni estructurar sus propios datos, volviéndose dependientes de proveedores externos. El aprendizaje clave radica en diseñar arquitecturas de automatización donde el conocimiento operativo y los datos específicos de la empresa queden bajo control interno.",
-      "conexion": "Se conecta directamente con la ciberseguridad y la soberanía tecnológica de la pyme.",
-      "pregunta": "¿Por qué depender exclusivamente de herramientas de automatización estándar sin datos propios limita la ventaja competitiva?",
-      "fuente": "Bain",
-      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVmpITWdrLU9sXzl1aS1JTzQ4TE1rZjdPN1ZWaS1xMUUxTkEtakowdFlFb25Qdk5wamNJQVdMNkV5cGdieWRZa1V1TGk3RmktbHVzQ3BIX2thU3hkTW1UTFVFNmkyekYtYncwVS1jWGlFd3VzU3Z0X0Z5cF9LZ0MtSnNLNA?oc=5"
+      "titulo": "Escalando la eficiencia: Integración de datos gobernados y automatización",
+      "por_que": "Para un empresario de nivel medio-bajo en automatización, comprender cómo las grandes tecnológicas estructuran sus herramientas ayuda a no automatizar el caos, sino a crear procesos limpios y seguros.",
+      "explicacion": "Recientemente Dell ha ampliado su enfoque en la llamada AI Factory combinando datos gobernados y automatización. En el mundo empresarial, esto significa que antes de implementar cualquier software o agente automatizado, se deben limpiar, organizar y proteger los datos de la compañía. Automatizar procesos sobre datos desordenados o dispersos solo acelera los errores. La automatización efectiva requiere un marco previo de gobernanza: saber qué datos entran, cómo se procesan y quién tiene acceso a ellos.",
+      "conexion": "Conecta con la dirección empresarial al establecer que la tecnología es un multiplicador de la estrategia, no un sustituto de una mala organización.",
+      "pregunta": "¿Por qué es un error intentar automatizar un proceso que maneja datos desorganizados?",
+      "fuente": "La Ecuación Digital",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0FIYzZxeEl1VndSU2xFU0dwcHNfc3ZXUFlXUXJ0ejNaLUZFa0lsRmpkQ0RDdW1sV1IxUWJYQmVoMjZfSjZNckk4QWtkaW9sM3RXMk1xMWZRMXdWLXpoQVU1aVNZM09zcWZ0Z2tIYzk0MWszc2NwWUlad0MtMy05U002dlpJamdPSFp3aDRLMkRodk90RmdaUUtOZDdLSU4zWEpqTnZweWxuUXc?oc=5"
     },
     {
       "area": "Gestión de equipos",
-      "titulo": "Capacitación y desarrollo: el impacto de los programas estructurados en el crecimiento operativo",
-      "por_que": "Un líder no solo dirige tareas, sino que diseña entornos de aprendizaje continuo que elevan el rendimiento general del equipo.",
-      "explicacion": "Tomando como referencia los programas de formación empresarial impulsados en centros de innovación como el de Medellín, observamos que la transformación digital y organizativa fracasa si no va acompañada de un plan sistemático de capacitación para los equipos. El concepto clave es que el desarrollo de habilidades del personal debe alinearse con los objetivos estratégicos de la dirección para evitar la resistencia al cambio.",
-      "conexion": "Se vincula con el concepto de liderazgo transformacional y la gestión del talento humano.",
-      "pregunta": "¿Qué diferencia existe entre capacitar puntualmente a un equipo y diseñar un entorno de aprendizaje continuo?",
-      "fuente": "Ruta N Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcVo5S0ZmSFY4RVJDMGRsVExVUlhYdTd0ZGY3WEVLc0JiVFNOcjFxcHh3MnhsN1Rza0lCbW85bFZMbm9Bdkhsd09YM2gxNl9FVEdiblhaTkYzQ09CZ1Fka0poU29Pa1F3X3pidl8yWUJNNVN4NU55bGNPQ1J4b1BMUlVSYUxTVUNJUmU5WjVZbER2WTdFaDc3V3YxUWhvbHhvdlA2dzdwajI1NnlNTHlYSV9INDgyMnVpVUY0LWpqUVlXbDVwQ2dES2VHcDY4dXZQMHZNOHFlQlFhV1BjWFRxYnplMjFrMi05aFVmS2RsQWk1MG9MenF3Ulo0TdIBiwJBVV95cUxOem9LYTZMQ3JoMzN5OGJZb1ZhRXA2SlZva1ZTNk5qTE9YQjJGaVdlcEJIZVA4QUpJV19vclVraktKUGN2QW1udlI0NExqMFhnZEw3b181NmZMQ1hwWlphVkNBLWtUcXpHUEdfMHlOTk0zV05JR3dZRG44Z1BRaFpPSHFRbjFOekE4eXhsQkp1LUJPT21Zbi1VTzdMcTQxSFNuUlBWak9XQS1LN1B3Vm4wZzdwam0wT0w1c0RiS1JkMUJMd0lmTHFvMklJMFVQS0NyN2F4ZGlTUDJMelZOOUxrMURlYlM5UVVsTngyMVdUcjREeXltaVpoY0IyeUt4VlNfM2hXc19WN0JrNFU?oc=5"
+      "titulo": "El peligro de perder el factor humano ante el crecimiento tecnológico",
+      "por_que": "A medida que introduzcas más automatizaciones y herramientas digitales en tu empresa, el riesgo de descuidar el bienestar y la cohesión de tu equipo humano aumentará exponencialmente.",
+      "explicacion": "Informes recientes de líderes de la industria tecnológica advierten sobre cómo el sector ha dejado de priorizar la seguridad y los valores humanos fundamentales en pro de la velocidad de despliegue. En la gestión de equipos, este fenómeno se refleja cuando el director prioriza métricas frías de productividad sobre la salud mental, el desarrollo y la estabilidad del personal. Un buen directivo equilibra la exigencia de resultados con la protección y el respeto hacia las personas que forman la organización.",
+      "conexion": "Se relaciona con la automatización, recordando que las herramientas están al servicio de las personas y no al revés.",
+      "pregunta": "¿Cómo puede un directivo medir si está priorizando las métricas de rendimiento por encima de la sostenibilidad humana de su equipo?",
+      "fuente": "Asociación Almendrón",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQVAxRUV5MDYyaHBFcVllOTBVWVowZENuUUY0d3lPOC1JdXlzS0xvMzN1QTdENkRfLWQ1SkZ0RGgtUDFhd3ZGRzMyekZ5LW5LV1ItNlVkRjI0RWtsZ2JVSXFzbXhTMXczU29HdzhSODhhN0s2WlVtcmV0b25fYW1UdGc1NEk2Smt3QjlCdGZaNWhiUWd6R0tocFhjakNvT0llVGRyZll3YVlwdHNPWXNHcFpQV1BXUQ?oc=5"
     },
     {
       "area": "Economía",
-      "titulo": "La inflación al 3.8% y su transmisión directa a los costes operativos de las empresas",
-      "por_que": "Comprender la macroeconomía permite anticipar subidas de costes, ajustar precios a tiempo y proteger los márgenes de beneficio del negocio.",
-      "explicacion": "Los datos recientes sobre la inflación en Estados Unidos situada en el 3.8% reflejan presiones persistentes en los precios que obligan a los bancos centrales a mantener tipos de interés elevados. Para un directivo, esto significa que el coste del dinero y de las materias primas sigue alto. El concepto clave es la 'espiral de costes': cuando la inflación general sube, los proveedores incrementan sus tarifas y los empleados exigen mayores salarios, erosionando la rentabilidad si no se ajusta la eficiencia.",
-      "conexion": "Se conecta directamente con la política monetaria y la gestión financiera del capital circulante.",
-      "pregunta": "¿Cómo afecta un entorno prolongado de tipos de interés altos y costes crecientes a la capacidad de inversión de una empresa?",
-      "fuente": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJuWmtUZlEyRWVZVUhSQ1FtQWV5Zk1EZ0JadTdZZ3B6TXVLOU9LdklmNnFteElQMVF3Q1RDTmJUVUlWNi1uM0EwazNObTFuMXBxRS1fQ05UX0VGYmpvTkVIQVJ2RlpKLWFTWkhpTnRHNHNrb1BnQ1l0aTB3NVhhVmpvbi1XNF9lQTJ4OEN1ZnJvZlNXN0VCelFZTzl2VDJfRHF4Y016blBiLS1vSzNhSm9HdXZQS3FTaUtpY0hESV9rcVNQckxfTEJNVU8?oc=5"
+      "titulo": "La intervención regulatoria y su impacto en el crédito y el consumo",
+      "por_que": "Para entender cómo se mueven los mercados y el poder adquisitivo de tus clientes, es fundamental comprender las políticas gubernamentales sobre el coste del dinero y las deudas.",
+      "explicacion": "Recientemente se ha debatido en la esfera política estadounidense la posibilidad de limitar drásticamente las tasas de interés de las tarjetas de crédito al 10%. Desde una perspectiva económica, los precios máximos o límites de tasas impuestos por ley generan efectos colaterales complejos: aunque benefician a corto plazo al consumidor reduciendo costos de endeudamiento, a largo plazo pueden provocar que las entidades financieras restrinjan el acceso al crédito para perfiles de mayor riesgo, contrayendo la liquidez general del mercado.",
+      "conexion": "Se conecta directamente con la economía general y la bolsa, ya que las restricciones al sector financiero alteran la valoración de los bancos y la confianza de los inversores.",
+      "pregunta": "¿Qué efecto secundario negativo suele provocar la imposición de un límite máximo legal a los tipos de interés en el mercado de crédito?",
+      "fuente": "AP News",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUVOWHJPNjREYXM4akEybENhMHVoOEQwTU9XcncyeTVzZHdUeWFzcTFjUnJuemE5YjdkRWZaSFpJU01CeF9pNjJVd3JGQ1NpRnZBRFBWY2hpaC1NalpIQkVDZC1BZlQyM244SFVYczhZLVBxVDE4N1MxNElGak9pU0tnaV9aOHA4azBsdndZNWxoZDdRQlhSTmk0Qk5CUVdxeGRGdmJiRQ?oc=5"
     },
     {
       "area": "Bolsa y mercados financieros",
-      "titulo": "Calificaciones de riesgo crediticio: qué significa una perspectiva negativa para una gran corporación",
-      "por_que": "Entender cómo las agencias de calificación evalúan a las empresas ayuda a comprender la salud financiera y el riesgo sistémico en los mercados.",
-      "explicacion": "La agencia Fitch calificó recientemente a Stellantis con una nota BBB y perspectiva negativa. En los mercados financieros, una perspectiva negativa no implica quiebra inminente, sino una advertencia de que las condiciones operativas o financieras de la compañía podrían deteriorarse, lo que encarecería su futura financiación. El concepto clave es el 'grado de inversión' y cómo el mercado castiga o premia la estabilidad de los flujos de caja.",
-      "conexion": "Se relaciona con el análisis fundamental de empresas y la evaluación del riesgo de endeudamiento.",
-      "pregunta": "¿Qué implicaciones tiene para una empresa que una agencia de calificación rebaje su perspectiva de estable a negativa?",
-      "fuente": "Investing.com España",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1NOUl9QcEUxNXlKemszM2lrTGVpam92bmRYMEVldkpTUjFYZXh0UlhWdFFwZkxqVzZuUUljTHhyZTdWa1JhcGpka2tsb3JDTURma3lGYjBmY1NrcjlZaVZ0aThrODhXc04yYmI3SmFNWFNhaU52QjQzUjFnMlRwUHFjZHRmMzllaG96dXl1UVJQLWdDSlE1cGJxTkVMSkRheFp6a1dnNWhrZE9lRlVueklxLTE?oc=5"
+      "titulo": "La importancia de la diversificación y la descorrelación de activos",
+      "por_que": "Aunque tu nivel en bolsa es bajo, comprender el concepto básico de buscar inversiones no correlacionadas te protegerá de perder todo tu capital ante una caída generalizada del mercado.",
+      "explicacion": "Informes recientes de análisis financiero señalan que la inversión descorrelacionada está ganando una importancia crucial en las carteras actuales. La descorrelación significa buscar activos cuyos precios no se muevan exactamente al unísono. Si tienes acciones tecnológicas y caen, contar con activos de otra naturaleza que respondan a dinámicas económicas distintas ayuda a amortiguar las pérdidas globales de la cartera. Es el equivalente financiero a no poner todos los huevos en la misma cesta.",
+      "conexion": "Conecta con la economía y la gestión de riesgos empresarial, aplicable también al modelo de diversificación de fuentes de ingresos en un negocio.",
+      "pregunta": "¿Qué significa en términos prácticos que dos activos financieros estén descorrelacionados?",
+      "fuente": "Mercados",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeDZhcjF3VzQ2TnNWcWNsUk1zR280VUZWYWhaYlFHQjBYRkkzbmdkUHFFSmRIMk9QOHVsdkFmTlhUS0lCREdCMno4MXVwUXhRMGNPX0R3aTY1MmJXcG9uY1hxRENlWGNJbWpwNldOOG0tOWgySHZicV9JM3hMTWpKUUYwTVBLWHdTckhlQVpWeVlfNm5pUDlDZndNV2Fkck1Mc2RidVJPbEo4R09SWXg1aHdZMWM2VS1ROWxxQQ?oc=5"
     },
     {
       "area": "Motociclismo y mecánica",
-      "titulo": "Par motor y potencia en sistemas de asistencia eléctrica: interpretación técnica básica",
-      "por_que": "Conocer los fundamentos mecánicos y eléctricos ayuda a evaluar con criterio técnico el rendimiento de motores, vehículos y maquinaria.",
-      "explicacion": "Al analizar la evolución de los motores eléctricos aplicados al transporte ligero, como los utilizados en la industria de la movilidad, surgen conceptos como la potencia (vatios) y el par motor (Newton-metro). El par motor es la fuerza de giro que permite arrancar desde parado o subir pendientes pronunciadas, mientras que la potencia indica la capacidad de mantener esa velocidad de trabajo. Un motor con alto par es ideal para arranques pesados, incluso si su potencia máxima nominal está limitada por normativa.",
-      "conexion": "Se conecta con la física elemental y los principios mecánicos de transmisión de fuerza.",
-      "pregunta": "¿Qué diferencia fundamental hay entre el par motor (torque) y la potencia máxima a la hora de mover una carga pesada?",
-      "fuente": "TodoMountainBike",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0tVdmVRN1B5UVRFbE1oeDRIczJyNjZTUkItWjBia1dQRXFyS0M1QlByMlZRb0c2bFFJV0oxdXk4dGZvMEZsNXlJQlBLdWFUUVo2TGdycUtoT3d1Yko1TFFhSlI5Yjh0SzluN1hzbmQta2RSMm5aaGFEbHdTbWRfSmdjMTZYWThIWWhvSXBQZG1zekJ6cUNKLXI4SF8zMlJ2Z1ZwdW52YUdETTF3UmJqQ1JEeGVXRVJTZzAwNW9zSWJQRkF4?oc=5"
+      "titulo": "Evolución de la propulsión: De los motores centrales a los motores de buje",
+      "por_que": "Para desarrollar tu criterio técnico y mecánico, conocer las diferencias arquitectónicas entre los distintos tipos de motores eléctricos te ayuda a entender cómo la ingeniería resuelve problemas de espacio y peso.",
+      "explicacion": "Recientemente, fabricantes importantes de componentes han revolucionado el mercado de la movilidad eléctrica ligera introduciendo avanzados motores de buje (ubicados en el centro de la rueda) frente a los tradicionales motores de pedalier (centrales). Un motor central transmite la fuerza directamente a la cadena, aprovechando las marchas de la bicicleta o moto y ofreciendo un comportamiento más natural en pendientes. En cambio, un motor de buje acciona la rueda directamente, simplificando la transmisión mecánica y ahorrando peso y espacio en el chasis.",
+      "conexion": "Conecta con la automatización y la ingeniería industrial, donde la simplificación de piezas móviles suele traducirse en menor mantenimiento.",
+      "pregunta": "¿Cuál es la principal diferencia de ubicación y funcionamiento entre un motor central y un motor de buje?",
+      "fuente": "Motociclismo",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3MwMWx0TUJTTjFjYW5EOE1lY1lmVm91bm5NQk5YRzFFbWl6cTlWRTdrN2NWQy1MLTFaN2RGblFpZTdFcjZBak9rLU1RbjRYQXREV1lNWjJsSm00OW9lVnNrcTA4RG5FTnJiQ05pcDRqMHU2ZGQtVGRGRkNYN0R0dVpLRVNISGhwbFlyT0F4WGFIUjRxNDJqY05MYUItMk9JTWlfa1kyb0TSAbYBQVVfeXFMTmVnT0hPZEw5cWpMazE3Z1NGWEYtQ1hVSEluS3FlSDdpNTRTVF9Jd1JORWVTSTlua1pWSVk5R08xSkxSZzZLVk81RTNJMFhjbU9KTjlxeEVVWW5LMHAybHFINDBHS09tbkJKQzJPeTRKdDZvQ3hzTm11bWNBNmxYNHJRV3lPWWhmd0hjSmJwY29QM1Q1czRfRDFHQ3BvV0xyVWRYZm9GLWhaaXhrYUl2R1JIN0VSNnc?oc=5"
     },
     {
       "area": "Cultura general",
-      "titulo": "La crisis global de vivienda: urbanismo, demografía y políticas públicas",
-      "por_que": "Ampliar la cultura general abarcando los grandes retos estructurales de las sociedades modernas mejora la perspectiva estratégica y el pensamiento sistémico.",
-      "explicacion": "A través de análisis recientes sobre la crisis de vivienda a nivel global desde Europa hasta América Latina, se observa un fenómeno complejo donde convergen el crecimiento demográfico de las ciudades, la escasez de suelo urbanizable y el aumento de costes de construcción. El concepto clave es la 'inflexibilidad de la oferta inmobiliaria': a diferencia de los bienes manufacturados, la vivienda no puede producirse rápidamente para absorber picos de demanda, generando tensiones sociales y económicas profundas.",
-      "conexion": "Se conecta con la economía urbana, la demografía y las políticas de desarrollo regional.",
-      "pregunta": "¿Por qué el mercado de la vivienda reacciona con tanta lentitud ante un incremento abrupto en la demanda de espacio urbano?",
+      "titulo": "El impacto cultural y el legado de los iconos musicales contemporáneos",
+      "por_que": "Ampliar tu cultura general incluye comprender cómo figuras artísticas clave transformaron la identidad generacional y la industria creativa del siglo XX.",
+      "explicacion": "A raíz del reciente fallecimiento de Mike Love, cofundador de The Beach Boys, vale la pena reflexionar sobre cómo esta agrupación redefinió la música pop y la cultura juvenil mundial en la década de 1960. No solo crearon un sonido característico asociado al optimismo y las armonías vocales complejas, sino que popularizaron un estilo de vida que influyó en la moda, el cine y la percepción global de la juventud occidental, demostrando el poder del arte para trascender fronteras geográficas y temporales.",
+      "conexion": "Se conecta con la dirección empresarial al analizar cómo la construcción de una marca cultural fuerte puede perdurar durante décadas en la mente colectiva.",
+      "pregunta": "¿Qué elementos característicos aportaron agrupaciones como The Beach Boys a la innovación musical de los años 60?",
       "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXd0tQUW9TcnNLRmhCMFJQUlpSN0ttSWVVT25mZnBMTGxrdXZadFBPY2lPbjhzSEVGNWJjaHMwY1F6LW9XZlRxM0RpdF9NT1E0OFU1UldNZmxMMU1Y0gFiQVVfeXFMT3E3VC01ak9tLXZkQUNNZ1NtNFZNQ1V4Q2xvZ1BpUUFKMDFidUxmZEJOMnhPaDdIUWN0b1pfTzNlM01EbDVFb21YVmF6UklZa3BFekZwWUxDeDBidTlLRVVTQlE?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03NVVGMV9zY3BTZ3hyV3Q0aWN0NDVVNzBzOElQM1dlRVhEZmNrcXE4ajhLWFNaUmhQekNrY1JnWWMzU1N1UlJ2eld0UVVvcEVtVDFWTHVZemdXaDRl0gFiQVVfeXFMTTRxS25FWmxnQzBYY0NwYUhXUE1ObGxJMEwtZERYdmwzcnQwMFJrRXBuM1dONlRNVWluQVRkdF9kVmwtQ3NUejVPOHdwTm5hQjJTSXZWRjJDUkpRTHRmelg4SEE?oc=5"
     }
   ]
 }
