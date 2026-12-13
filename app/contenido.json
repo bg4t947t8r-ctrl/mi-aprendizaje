@@ -4,73 +4,73 @@
   "items": [
     {
       "area": "Dirección empresarial",
-      "titulo": "Estrategias de crecimiento y enfoque operativo",
-      "por_que": "Para entender cómo equilibrar la innovación y la eficiencia en la gestión diaria de una empresa.",
-      "explicacion": "A partir de estrategias corporativas recientes de grandes marcas como Spectrum Brands, el enfoque se centra en alinear la innovación de productos con una estricta eficiencia operativa. Para un directivo, esto significa no dispersar recursos en múltiples frentes sin antes asegurar que los procesos principales generen flujos de caja estables y predecibles.",
-      "conexion": "Se relaciona directamente con la economía de escala y la asignación eficiente de capital.",
-      "pregunta": "¿Qué dos pilares fundamentales deben equilibrarse según la estrategia analizada?",
-      "fuente": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0ZDYm9mVUo2MlJiNjliOTZUdlFTMlBVRC1zOHFoT3ZSUEhrSlRFVEF6d0J1QnFMY204UTk1UFZJTUNhVFU4MWpPNmtBTTVqbHBkUFpwVFgyX3k4ZGRHbzEwR2I1T3ozcHFxel9XWDZSMHNUbjVNQ3JnZzlaNU1sNEdmNFNYSlZYd1JpV2x2X1NxXzZpb3YxLWNzM0VRNlpmdXM3ZGdzQlFGb2pBb1dUOTNFQXB1WjNoMHc?oc=5"
+      "titulo": "Estrategias de desriesgo en la cadena de suministro global",
+      "por_que": "Para entender cómo proteger tu negocio frente a interrupciones geopolíticas y dependencias excesivas de proveedores externos.",
+      "explicacion": "Recientemente la Unión Europea ha replanteado sus planes para reducir la alta dependencia de países como China en sectores clave. Para un directivo, esto ilustra el riesgo de tener un único punto de fallo (single point of failure) en la cadena de suministro. La lección empresarial es diversificar proveedores y evaluar el riesgo geográfico para garantizar la continuidad operativa.",
+      "conexion": "Se conecta directamente con la gestión de riesgos financieros y la resiliencia operativa en momentos de incertidumbre económica.",
+      "pregunta": "¿Qué impacto tendría en tu empresa actual si tu proveedor principal dejara de suministrar mañana?",
+      "fuente": "Reuters",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVF96SkRxMlBHWHFoWEU5cFR4S2dmNUxNaVBMUXJkQnFaNlVWV0VJaWJaUE5kVkRjSHhtRmFaQlN0dk9YTUdNZUxsSHU3X1JlV3dvVV9lVWVQOHVLZ1UySGxTTUhMT09xaUs3cW1iSG1CZGlsRVFGV3Vsc1dBamNQLUVTY3NvR2xEeFNmdXhNM29mMHFtNUMwTnhYci1vVzNwZWRIVlRSSjVVYno1OEE?oc=5"
     },
     {
       "area": "Automatización",
-      "titulo": "La necesidad de mecanismos de seguridad en sistemas autónomos de IA",
-      "por_que": "Porque a medida que implementes automatizaciones avanzadas, necesitarás saber cómo mitigar riesgos operativos graves.",
-      "explicacion": "El banco central de la India (RBI) ha solicitado recientemente a las entidades financieras incorporar interruptores de emergencia ('kill switches') para los sistemas de inteligencia artificial autónomos. En dirección de empresas, automatizar procesos complejos sin un método rápido de intervención humana ante fallos críticos puede paralizar la operativa entera de la organización.",
-      "conexion": "Conecta con la gestión de riesgos tecnológicos y la gobernanza de sistemas informáticos.",
-      "pregunta": "¿Qué mecanismo físico o lógico exigen los reguladores para detener sistemas autónomos en caso de error?",
+      "titulo": "Sistemas de emergencia y control (kill switches) en IA autónoma",
+      "por_que": "A medida que implementes automatizaciones avanzadas, necesitarás mecanismos de seguridad para evitar fallos catastróficos en cascada.",
+      "explicacion": "El Banco Central de la India (RBI) ha solicitado recientemente a las entidades financieras que implementen 'kill switches' (interruptores de apagado de emergencia) para los sistemas de inteligencia artificial autónomos. En automatización empresarial, esto enseña que todo flujo automatizado o agente autónomo debe tener una vía rápida de desactivación manual ante comportamientos imprevistos o errores lógicos.",
+      "conexion": "Conecta con los principios de gobernanza de TI y la gestión de riesgos tecnológicos en proyectos de digitalización.",
+      "pregunta": "¿Cuentas con un método rápido para detener un proceso automatizado si este empieza a cometer errores masivos?",
       "fuente": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVU54dmtGWXV2ZW5nSlNUVE52UmRUNldIN2VjejNqRjVsTHpKR2JyT2VzS1YwOU90TnFTM1Y0UnEtZzdQVTZndDlIUjl1b1lMOXlBcUlZYWtPdDZsaHBSTi1yT2RXS0djcFd3QjJlQ0NOY0tpcGhUMXN0azVScDhxSFFkZ3REZHY4MlZVX3M1bDg4TzRXbWdJTHV1QUVvTk1mZEtnVkFYVmhQSGhiZTBOLV81WFVXZVdjdFpMVWJQbm9pU1J6ZzdodHhBZXBZSkI0bVc2cUw3RUF2Q1h5c2c?oc=5"
     },
     {
       "area": "Gestión de equipos",
-      "titulo": "Liderazgo en entornos de alta complejidad tecnológica",
-      "por_que": "Para aprender a gestionar la brecha de conocimiento técnico entre la alta dirección y los equipos especializados.",
-      "explicacion": "Recientes declaraciones del CEO de Anthropic señalan que muchos altos ejecutivos en grandes tecnológicas no alcanzan a comprender la complejidad real de la IA que despliegan. Como directivo, el reto no es conocer cada línea de código, sino saber escuchar a los expertos técnicos y crear un puente de comunicación efectivo para evitar decisiones basadas en expectativas irreales.",
-      "conexion": "Se conecta con el concepto de asimetría de información dentro de las organizaciones.",
-      "pregunta": "¿Cuál es el principal peligro de que la dirección desconozca la complejidad técnica de las herramientas que implementa?",
+      "titulo": "La brecha de comprensión entre la alta dirección y los equipos técnicos",
+      "por_que": "Para evitar exigir resultados irreales a tus colaboradores debido al desconocimiento de la complejidad técnica real.",
+      "explicacion": "Directivos de empresas tecnológicas han señalado recientemente que los altos cargos de grandes corporaciones a menudo no comprenden la verdadera complejidad operacional de la inteligencia artificial. Como directivo, liderar equipos técnicos requiere empatía y escucha activa para entender las limitaciones y tiempos reales, evitando la frustración y el desgaste del talento por metas desconectadas de la realidad.",
+      "conexion": "Se relaciona con el liderazgo efectivo y la comunicación asertiva entre diferentes departamentos dentro de una organización.",
+      "pregunta": "¿Cómo aseguras que las expectativas que pones sobre tu equipo técnico están basadas en su realidad operativa?",
       "fuente": "IDNFinancials",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmNvalRiZUxDbnQ0SldmNlVnN0UxeFdXTkNPRUtFa01LNEszQ05XeDZwbXZ3bGhaa2ZWcVpwaDk5b2FjY2pHanAwazk3TkxVVHI2dHNLSWU1OVFxMXZOYW0yOU9BYU5wTkkzRTgxazNiT3JKSDRxallKYV9nX1V6bnJLWDRTT0JGNGhLOFlyMUc2S1ZISVEzYVFLc3pWZGE0ajl2QjFXQTlHdzFFb1NwclZTU1hBX1k5eEtZZWNuTGhWUWVGYWFFNlFZUQ?oc=5"
     },
     {
       "area": "Economía",
-      "titulo": "El impacto macroeconómico de las restricciones crediticias y energéticas",
-      "por_que": "Para comprender cómo las decisiones sobre materias primas y financiación influyen directamente en la inflación y los mercados.",
-      "explicacion": "Informes recientes sobre la economía venezolana indican que las reducciones de la inflación dependen estrictamente de los ingresos por ventas de petróleo y de límites estrictos al crédito comercial. A nivel macroeconómico, restringir el crédito frena la inflación a corto plazo, pero también estrangula la liquidez necesaria para el crecimiento empresarial orgánico.",
-      "conexion": "Conecta con la política monetaria restrictiva y su dualidad para controlar la subida de precios.",
-      "pregunta": "¿Qué dos factores principales condicionan la contención de la inflación en escenarios de crisis petrolera?",
-      "fuente": "Reuters",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHFQT1BTS21BSEZMLWt6OEJvWnNWbXNYQ3JTRXQxMEtSajVtTS1fd0FJOEVnZ1pSSHJMY09RcWYtaE9hdVZXRUZIa3NNeE9nc3JydUFFN0hrcWc3eDI5ZDNTOTdDUlBIMTVOUFE2SjZJQUZkOWVMeUZkRzc0a2VKd1hkTVBlQXh5LWE1SjFoYmhhc3lRRjRSdmx6OWVrdm9ISmJRcDZVQ3ltbnBCYmNObUN0akNobnB1d2FER2xRNA?oc=5"
+      "titulo": "Presión política sobre los bancos centrales y tipos de interés",
+      "por_que": "Para comprender cómo las decisiones macroeconómicas y la presión gubernamental afectan directamente al coste de financiación de tu empresa.",
+      "explicacion": "Informes recientes detallan presiones directas sobre los gobernadores de la Reserva Federal para recortar los tipos de interés. En economía, la independencia de los bancos centrales es crucial para controlar la inflación; cuando se presiona políticamente para bajarlos, existe el riesgo de recalentar la economía y disparar los precios, lo que encarece el crédito para las empresas a largo plazo.",
+      "conexion": "Conecta con la planificación financiera empresarial y la gestión de deuda corporativa ante escenarios de tipos de interés volátiles.",
+      "pregunta": "¿Cómo influyen las fluctuaciones en los tipos de interés en la estrategia de inversión y financiación de un negocio?",
+      "fuente": "TradingView",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSDNzd1ZMMl9heTJ4S3djT2hCTXRYa3RzemMwTm0zclVoT09ld2NoaDFUal82T3FtUjJvMk1aUnFLMXNKX25SSzV0NDdXOWRYaWR1LUl0OWc5RGc1b0RfVmVwLVhGemdlUGk2djFJeFpqWk9yR3VEVXR1RGo5MGlSZmRVLVFkWFFPOEpzR3ozTmo4Mmh2WHN2RkRMVzNPZW5xT04tX3kzY0E4NWZvRVdrZWsyRTlJWmNkbENXWktEX19sWDVPbkhubkdJczJ6cENGMS01OURHSFFHZzg?oc=5"
     },
     {
       "area": "Bolsa y mercados financieros",
-      "titulo": "La tokenización de activos tradicionales en los mercados organizados",
-      "por_que": "Para conocer hacia dónde evoluciona la infraestructura del mercado bursátil global.",
-      "explicacion": "El operador bursátil Cboe y Ondo Finance firmaron recientemente un acuerdo para explorar la tokenización de acciones y fondos cotizados (ETFs). La tokenización utiliza la tecnología de registros distribuidos para representar activos tradicionales de forma digital, lo que promete reducir los tiempos de liquidación y aumentar la accesibilidad a los mercados financieros privados y públicos.",
-      "conexion": "Se relaciona con la innovación financiera y la digitalización de instrumentos de inversión tradicionales.",
-      "pregunta": "¿Qué tecnología subyace en los procesos de tokenización de acciones y ETFs?",
+      "titulo": "La tokenización de activos bursátiles y el comercio continuo",
+      "por_que": "Para conocer las tendencias tecnológicas que están transformando la infraestructura tradicional de los mercados financieros globales.",
+      "explicacion": "Entidades como Cboe y plataformas financieras han firmado acuerdos para explorar la tokenización de acciones y fondos cotizados (ETFs). La tokenización consiste en representar digitalmente un activo financiero mediante tecnología de registros distribuidos, lo que abre la puerta a mercados abiertos las 24 horas y mayor liquidez, cambiando la forma en que se negocian los títulos en bolsa.",
+      "conexion": "Se conecta con la evolución de la tecnología financiera (Fintech) y la digitalización de activos tradicionales.",
+      "pregunta": "¿Qué ventaja principal aporta la tokenización frente a los horarios tradicionales de apertura y cierre de las bolsas?",
       "fuente": "TradingView",
       "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNclVjSTBRNURfby0xakxUWlh3Z2RYN3lvNUxYUlhyel9KaHJ0VDIxX2FnOTdNeFp3MjZSdFN0NTkwX0pXS1FMOGFDcjNpcDdNOWY4akJwNU0xZnV6U1BETUlmWU1uRUlCbTZEX2Y3bk53emtaQk9waTNPTEl3MGxfV2dIYi1EdzJCN0l2dG9xZFFPQmEwV1h1WFQ4X0pHcEF6eTQzVDN0QnJOc0k2bWtZUU1yTXNndlJ2aWQzeWl2SU5GOWlG?oc=5"
     },
     {
       "area": "Motociclismo y mecánica",
-      "titulo": "Conceptos básicos de los motores de buje en la propulsión ligera",
-      "por_que": "Para entender una alternativa mecánica fundamental en la evolución de los vehículos ligeros eléctricos.",
-      "explicacion": "Fabricantes como Bosch han popularizado recientemente el uso de motores de buje ('hub drive') en sistemas de asistencia eléctrica. A diferencia de los motores montados en el eje central del pedalier, el motor de buje se sitúa directamente en el centro de la rueda, simplificando la transmisión mecánica al no requerir que la fuerza pase a través de la cadena de la bicicleta.",
-      "conexion": "Conecta con la ingeniería mecánica y la optimización de la eficiencia en la transmisión de energía.",
-      "pregunta": "¿Dónde se ubica físicamente un motor de buje en comparación con un motor de pedalier?",
-      "fuente": "Mundo Deportivo",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3MwMWx0TUJTTjFjYW5EOE1lY1lmVm91bm5NQk5YRzFFbWl6cTlWRTdrN2NWQy1MLTFaN2RGblFpZTdFcjZBak9rLU1RbjRYQXREV1lNWjJsSm00OW9lVnNrcTA4RG5FTnJiQ05pcDRqMHU2ZGQtVGRGRkNYN0R0dVpLRVNISGhwbFlyT0F4WGFIUjRxNDJqY05MYUItMk9JTWlfa1kyb0TSAbYBQVVfeXFMTmVnT0hPZEw5cWpMazE3Z1NGWEYtQ1hVSEluS3FlSDdpNTRTVF9Jd1JORWVTSTlua1pWSVk5R08xSkxSZzZLVk81RTNJMFhjbU9KTjlxeEVVWW5LMHAybHFINDBHS09tbkJKQzJPeTRKdDZvQ3hzTm11bWNBNmxYNHJRV3lPWWhmd0hjSmJwY29QM1Q1czRfRDFHQ3BvV0xyVWRYZm9GLWhaaXhrYUl2R1JIN0VSNnc?oc=5"
+      "titulo": "Interpretación de la potencia y el par motor en sistemas de propulsión",
+      "por_que": "Para dominar los conceptos mecánicos básicos que rigen el rendimiento de cualquier motor, ya sea térmico o eléctrico.",
+      "explicacion": "Al analizar las especificaciones técnicas de motores modernos, es fundamental distinguir entre potencia (los caballos de fuerza que determinan la velocidad máxima) y par motor (la fuerza de giro que define la capacidad de aceleración desde parado y la respuesta en pendientes). Comprender esta diferencia ayuda a evaluar qué motor ofrece mejor rendimiento según la aplicación práctica necesaria.",
+      "conexion": "Conecta con la física aplicada y la comprensión técnica de la maquinaria utilizada en entornos industriales y de transporte.",
+      "pregunta": "¿Qué magnitud mecánica (potencia o par motor) es más importante para arrastrar una carga pesada desde parado?",
+      "fuente": "TodoMountainBike",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0tVdmVRN1B5UVRFbE1oeDRIczJyNjZTUkItWjBia1dQRXFyS0M1QlByMlZRb0c2bFFJV0oxdXk4dGZvMEZsNXlJQlBLdWFUUVo2TGdycUtoT3d1Yko1TFFhSlI5Yjh0SzluN1hzbmQta2RSMm5aaGFEbHdTbWRfSmdjMTZYWThIWWhvSXBQZG1zekJ6cUNKLXI4SF8zMlJ2Z1ZwdW52YUdETTF3UmJqQ1JEeGVXRVJTZzAwNW9zSWJQRkF4?oc=5"
     },
     {
       "area": "Cultura general",
-      "titulo": "El simbolismo cultural e histórico detrás de obras musicales icónicas",
-      "por_que": "Para enriquecer tu acervo cultural analizando cómo el arte refleja los cambios sociopolíticos de una época.",
-      "explicacion": "Análisis recientes sobre canciones clásicas de la cultura pop, como el famoso tema 'American Pie' de Don McLean, recuerdan que detrás de grandes éxitos existen complejas crónicas cifradas sobre la pérdida de la inocencia generacional y los cambios drásticos en la sociedad estadounidense de finales de los años cincuenta.",
-      "conexion": "Conecta con la historia contemporánea y la sociología de los movimientos culturales del siglo XX.",
-      "pregunta": "¿Qué periodo o momento histórico suele simbolizarse metafóricamente en la cultura popular como 'el día que murió la música'?",
+      "titulo": "El fenómeno del quimerismo biológico en humanos",
+      "por_que": "Para ampliar tu cultura científica comprendiendo cómo la biología humana desafía las definiciones simples de individualidad.",
+      "explicacion": "Estudios científicos recientes analizan el quimerismo humano, un fenómeno fascinante donde un individuo alberga en su cuerpo poblaciones celulares procedentes de otro ser humano (como ocurre a veces entre madres e hijos durante el embarazo o en casos de gemelos absorbidos en el útero). Esto demuestra que nuestra identidad biológica es mucho más compleja y colaborativa de lo que aparenta a simple vista.",
+      "conexion": "Conecta con la genética moderna, la medicina regenerativa y la evolución de nuestra comprensión sobre la vida.",
+      "pregunta": "¿De qué manera la existencia de células ajenas en nuestro organismo altera el concepto tradicional de la individualidad genética?",
       "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yNXVnSE51ZHBEVmhWLXY1VXFreURoWUNDVjBRQVdZNS02ekpYSXp5bjBqS0tsSFJndnM4aUFCY3FYU3hQYVdlaDdoTF9SU1FsRUZVSkdKS1MtTjd60gFiQVVfeXFMTjBPTVJBTkh0VFU0Uzc1dWlwR19qMXhhS2p6TGl3YmJiMXZMb0x5UGlKV0VsWG4tdWtGd2pINXYwcXE0bkhFR2dWOXU3STlTZ1g3N2IzUWNLMUpaWF9lRjhNdlE?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtOFVNdzJMMW1EczBIWWZpVURWT2xvY1JwUjNCdERvd1RweHEyMlNTd19Mb1NBazQzZmVHMU03Q0tES2djS3YyVHhXOFdxWXFJdDNVQVAyUDFHeDNv0gFiQVVfeXFMT0F6MnlLODY0NXpmLS0zZE5qQXJZNkMwUTZRR3pjeklFWkV6NFNiNnppNExHcVdVcldvWDdRVVhmVTdKVnhfMzZIVDZ4aFB6MmFfeHBxRi1hY0FpUjc2RHRGM3c?oc=5"
     }
   ]
 }
