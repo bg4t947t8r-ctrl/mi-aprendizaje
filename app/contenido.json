@@ -1,76 +1,76 @@
 {
-  "titulo": "Briefing de Aprendizaje de Pedro",
-  "fecha": "2026-12-19",
+  "titulo": "Briefing Personal de Aprendizaje para Pedro",
+  "fecha": "2026-12-20",
   "items": [
     {
       "area": "Dirección empresarial",
-      "titulo": "Estrategias ante la debilidad de inversión y riesgos macroeconómicos",
-      "por_que": "Como directivo, entender cómo el entorno macroeconómico afecta los planes de inversión te permite anticipar riesgos y ajustar presupuestos con agilidad.",
-      "explicacion": "Analistas del Tec de Monterrey señalan que la inversión débil y los riesgos comerciales nublan el panorama para 2027. Para un empresario, esto significa que la planificación financiera no puede basarse en proyecciones optimistas de crecimiento automático. Es vital adoptar un enfoque de gestión de caja riguroso, priorizando proyectos con retornos claros a corto plazo y manteniendo reservas de liquidez para proteger el núcleo del negocio frente a la incertidumbre.",
-      "conexion": "Se conecta directamente con la gestión de riesgos en el área de economía y finanzas corporativas.",
-      "pregunta": "¿Qué medida de precaución financiera deberías revisar en tu empresa ante un escenario de inversión débil?",
-      "fuente": "Mexico Business News",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOEx0MWtaVFlHU0dwb1BENDhpOW9UY2J1WkdYUlVVbG1zVG1JczRUY0JDQUVSYXE3elZjMm8xZTFqWWxRUE5EQ3Nwenc3aW40dmppZ0F4MVhrZ1J6dEROT3dWakxXUnRrMW1hNU1nZ1IyRVZzQWxEdXZsXzlXYW9Fb3ZTR1NSbnNwNDJyb0hoSWhLMEYydGx3TUMxUkF0b0dGQVJmVzlTNXBBMFlIR3c?oc=5"
+      "titulo": "Gestión de riesgos comerciales y resiliencia en la cadena de suministro",
+      "por_que": "Como directivo, entender cómo los cambios geopolíticos y comerciales afectan las operaciones evita cuellos de botella críticos en tu propia empresa.",
+      "explicacion": "Recientemente se ha analizado cómo la inestabilidad y los riesgos comerciales globales obligan a redirigir rutas logísticas, como barcos tanque cambiando de destino a última hora. Para un empresario, esto ilustra la importancia vital de no depender de un solo proveedor o mercado. La diversificación y la agilidad operativa son los pilares que permiten a una compañía absorber impactos externos sin colapsar.",
+      "conexion": "Se conecta directamente con la gestión de inventarios y la planificación estratégica a largo plazo vista en economía.",
+      "pregunta": "¿Qué estrategia principal puede adoptar una empresa para mitigar el impacto de una interrupción imprevista en su cadena de suministro?",
+      "fuente": "Reuters",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2FoVk1WOEVDeC1lVFZPT2VwOXhuZ3lQN1h2YXNHTDZ3SVNtVUxrM0NjVnQ0OUFfWXJ1RkhOUG9QcmtmUmU5UUdseHkzbUZRNVdSeng0WUZva0VvUDEzX1RTTXBXSEhrN3k2c0hXY2JvcjVMRGtkZk5LQUc1Q21VSVMzbmF0b3VLbXNnUGFWdHFCbHU1N21SLU9FWDVqd3B2X1lGdUk3S0FfZGZfMDVjUW5wbHhOZmdmOG5aMGFkYm1sRmxOeWlXUg?oc=5"
     },
     {
       "area": "Automatización",
-      "titulo": "La automatización predictiva en operaciones comerciales",
-      "por_que": "La automatización ya no es solo administrativa; usar modelos predictivos optimiza la cadena de valor y reduce el desperdicio operativo.",
-      "explicacion": "Recientemente, empresas como Chipotle han nombrado directores de inteligencia artificial y desplegado tecnología de preparación predictiva de alimentos. Este concepto va más allá de automatizar tareas repetitivas: utiliza datos históricos para predecir la demanda y ajustar los flujos de trabajo en tiempo real. Para un directivo, esto enseña que el verdadero valor de la automatización reside en su capacidad predictiva para minimizar costes y mejorar la eficiencia.",
-      "conexion": "Vinculado con la optimización de procesos y la toma de decisiones basada en datos.",
-      "pregunta": "¿En qué área de operaciones de tu negocio podrías aplicar modelos predictivos en lugar de reaccionar sobre la marcha?",
-      "fuente": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSjM1dWY3WGNRdXJfX0FXZWFqTHc4Ung0d092TUlpR0lFeU1lSGNNa2l6ZWtlTTV3dUJPVzRPMXRZU0tyQ0R6Vm1ULTNmdDJVNW9vbWQ5aWJGUVVQMnU3U09qM2ExSzlBcUJjVUwxYUgybXQzcmRneWh3YXRYdUllTjB1TEE3TGtfeEhJOUxSeEhvaElRV2EySDl1U3BjSVlHdm13ODlfVTZPaGlBME5fMVF1dVcwTnFMS2ZuVUVwM19sdFUyaGdaZUt1RkVmUndZOERQcW93NA?oc=5"
+      "titulo": "El doble filo de la IA avanzada: herramientas como Artex y el impacto en la seguridad",
+      "por_que": "La automatización y la inteligencia artificial escalan tanto la eficiencia operativa como las vulnerabilidades tecnológicas, algo que todo empresario digital debe vigilar.",
+      "explicacion": "Informes recientes en ciberseguridad alertan sobre herramientas de IA sumamente potentes y automatizadas, como Artex, capaces de potenciar hackeos masivos a una escala sin precedentes. Para un directivo, esto enseña que a medida que automatizamos procesos y adoptamos nuevas tecnologías, la superficie de ataque y los riesgos asociados crecen exponencialmente, haciendo indispensable invertir en ciberseguridad desde el diseño.",
+      "conexion": "Vinculado con la gestión de riesgos tecnológicos y la gobernanza de datos en las organizaciones modernas.",
+      "pregunta": "¿Por qué el incremento de la automatización impulsada por IA suele ampliar la vulnerabilidad de los sistemas de una empresa?",
+      "fuente": "BBC",
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9laEx4cUZ1dHU3THl4QVJYVVpQUUhJWkRIM0dLV21lMU5kTFptY1h4ODEyVjVyWl9ULXN6ckczOVZfZ0NndGs0VExzcWJCaXROTHZrMnJuTDhRZm9f0gFiQVVfeXFMT0s0dGc2R0FlQnp6MndCSjNCUjEtY3dMQVhZVTVKWW1ES0lha3JwQnVLWXFld212Q0txN3dLazJFc3YxdERwZFFDY21IbVk2aGxaWTZiSnZyZmhyaWVlb0U0X2c?oc=5"
     },
     {
       "area": "Gestión de equipos",
-      "titulo": "Liderazgo bajo presión:alinear al equipo ante la incertidumbre económica",
-      "por_que": "Cuando el entorno externo muestra señales de contracción, los equipos tienden a desmotivarse o entrar en incertidumbre operativa. El líder debe saber guiar.",
-      "explicacion": "Informes recientes sobre la cautela de los consumidores y la ralentización de las ventas navideñas en mercados clave muestran cómo el entorno macroeconómico impacta la moral y la operativa comercial. Como directivo, tu rol no es ocultar los retos, sino traducir la incertidumbre en objetivos claros y alcanzables. La comunicación transparente sobre las prioridades ayuda a enfocar la energía del equipo en lo que sí se puede controlar.",
-      "conexion": "Conectado con la dirección estratégica y la comunicación organizacional eficaz.",
-      "pregunta": "¿Cómo comunicas un desafío de mercado a tu equipo sin generar parálisis por miedo?",
-      "fuente": "Reuters",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVg1UmVidUpBNjdRRm54NzdzVktuUEJtcE1uUFN1YUpDRS1XV0tjMzFyNGVzN3lLMlpURTNXSGJZTnZDRFloa2FpaEppME8teDZ4WUtjT0xPaHdmTVptOTdUNkhmS3dDWlFGcUlqbVVEVjUtY1lfUHFPUEpobF9UMXp4YzVobmhZd002cHlJRXEwQXJFMzRMajJDNV9ORGU1dVRQLVl5d0Z1QWRDWi1BQlJ2UjRXclQtTnIxOHc5eGdHdjg?oc=5"
+      "titulo": "El factor humano y la resiliencia ante situaciones límite",
+      "por_que": "Comprender cómo reaccionan las personas bajo presión extrema ayuda a diseñar mejores dinámicas de liderazgo, apoyo mutuo y cohesión en equipos de alto rendimiento.",
+      "explicacion": "A través de investigaciones profundas sobre la supervivencia en accidentes aéreos y crisis severas, se ha documentado que los equipos que logran superar situaciones críticas no solo dependen de los protocolos, sino de la comunicación transparente, la confianza radical y el rol de liderazgo colaborativo. En el entorno empresarial, fomentar este tipo de cultura evita el pánico y optimiza la toma de decisiones colectiva bajo estrés.",
+      "conexion": "Conecta con la psicología organizacional y la creación de entornos de trabajo psicológicamente seguros.",
+      "pregunta": "¿Qué elemento clave, más allá de los protocolos técnicos, suele marcar la diferencia en la supervivencia y cohesión de un equipo ante una crisis?",
+      "fuente": "BBC",
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HNk0yY2Z1YUJRWUc1NktxMWhyUVRTUlRpVE5fT0FvOXFCV1M0VkRTT0FfYlpyWkUzVVFiRk9TV0g0alRXdDJzeXFGTGhHZzJqNXpCU1laVFFhV01R0gFiQVVfeXFMUDQwbXE2UURETjdMTmtkeEhUZlJVeUxySXpmTWVmbklndm11Z2k4ZThtUTVqWXpuRFctV0daWDBGbnNTV0dMckUyT3B2VlRjR2tZS1NDdzN5dl9ENklwMkVHUmc?oc=5"
     },
     {
       "area": "Economía",
-      "titulo": "Credibilidad de los bancos centrales y control inflacionario",
-      "por_que": "Los tipos de interés y las políticas monetarias determinan el coste del capital para tu empresa y el poder adquisitivo de tus clientes.",
-      "explicacion": "Analistas financieros discuten cómo los bancos centrales están recuperando credibilidad en su lucha contra la inflación, aunque persisten preocupaciones sobre posibles correcciones excesivas. La inflación y las tasas de interés son variables críticas que alteran el comportamiento del consumidor y el acceso a financiación. Comprender este ciclo ayuda a entender por qué los costes de endeudamiento fluctúan y cómo proyectar escenarios financieros realistas.",
-      "conexion": "Conectado directamente con la estrategia de precios y costes de financiación en dirección empresarial.",
-      "pregunta": "¿De qué manera un cambio en los tipos de interés afecta directamente el modelo de costes de tu sector?",
-      "fuente": "TradingView",
+      "titulo": "La credibilidad de los bancos centrales y el control de la inflación",
+      "por_que": "Las decisiones de política monetaria impactan directamente en el coste de financiación, la inversión y el poder adquisitivo de los clientes de cualquier negocio.",
+      "explicacion": "Analistas financieros recientes debaten sobre cómo los bancos centrales, como la Fed, están recuperando su credibilidad como combatientes de la inflación, aunque persisten preocupaciones sobre posibles sobrecorrecciones en los tipos de interés. Para un directivo, entender estos ciclos económicos permite anticipar subidas en los costes de capital y ajustar las previsiones financieras de la empresa con mayor realismo.",
+      "conexion": "Se relaciona con el análisis de los rendimientos de la deuda pública y su efecto en la economía real.",
+      "pregunta": "¿Qué riesgo principal señalan los críticos cuando un banco central intenta frenar la inflación de forma muy agresiva?",
+      "fuente": "Economía",
       "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUURnUG8wVnRyRll0OXc4R3A2c0d5NG9DXzBJT2RhWjFIVjNXUWFid3JiVjRMUHNZSktKVVBiYUhla21fZkY3MHFWMDYxSDhVN1Q0Q1FDVF9JX1RKdHgyTXZBd0pPNHBRVnZFS2xxakktUElYOGpBRVJTYXI0dWtYMHRxS2tzc0d5VktnT1pDTHhSRkN6VGdiN1FnREpnNTAwN3ZCVlBJclVzYi1LY283bFFVb3ZaaTh0SlpzQ2s5R01pdHBtSUVrQl94YnpTZjdHTGZtMjFhUzZEa283dUJ2ek5kUUhmR0dwWk5XYm9mby1ZalVFMXRNYmI0d0Q1TDlUekFoTQ?oc=5"
     },
     {
       "area": "Bolsa y mercados financieros",
-      "titulo": "Gestión de riesgos sistémicos y la falacia de la seguridad absoluta",
-      "por_que": "Analizar las advertencias recurrentes sobre el sistema financiero ayuda a desarrollar un pensamiento crítico frente al riesgo y la especulación.",
-      "explicacion": "Figuras del análisis financiero emiten alertas periódicas sobre la fragilidad potencial de los mercados de valores, inmobiliario y bancario. En lugar de caer en el alarmismo, el inversor y directivo debe entender el concepto de riesgo sistémico: cómo un fallo en una parte interconectada de la economía puede propagarse rápidamente. El aprendizaje clave es construir estructuras financieras con suficiente resiliencia (fondos de maniobra, baja dependencia de deuda tóxica) para soportar shocks externos.",
-      "conexion": "Relacionado con la gestión de tesorería y la planificación de contingencias empresariales.",
-      "pregunta": "¿Qué es el riesgo sistémico y por qué no debe ignorarse en la planificación a largo plazo?",
-      "fuente": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUk5KWHQta05hbHdXRTFEbTExQS1HNWR5T2dlaEI4ejhObFEyNURXMUJoM0tIY1RHWnh0OWtma3gtVmpOWTJJTG8yTlgwSzcwWmpzWnBWaFFNOVYyQkF2akZPOEVIallzVzdpcWdyMG1pWGJGaEJRMzFYdEZDUVF6emhEekpUaWN5Z24xRkFJSXhSTmlGZ2pkS2FCOFg2M19GdmhJRVkzOG5SU1o1dXJMeWoya1p6b01TTTJJMVEyQU1BZHlkd3FBbWROV2x6aVhXUWZER2R1LUNpbGkya0RWNDh3?oc=5"
+      "titulo": "Mercados privados y su apertura a inversores minoristas",
+      "por_que": "Ampliar la perspectiva financiera más allá de la bolsa tradicional ayuda a entender dónde se mueve el capital de las grandes corporaciones y fondos de inversión.",
+      "explicacion": "Los mercados privados (inversiones en empresas no cotizadas, capital privado y deuda privada) han dejado de ser exclusivos para grandes instituciones y poco a poco se abren a nuevos perfiles mediante plataformas reguladas. A diferencia de las acciones cotizadas, estos mercados ofrecen menor liquidez a cambio de expectativas de rentabilidad descorrelacionadas del mercado bursátil diario.",
+      "conexion": "Conecta con la diversificación financiera global y la financiación alternativa para empresas en crecimiento.",
+      "pregunta": "¿Cuál es la principal característica diferencial entre invertir en mercados cotizados (bolsa) y en mercados privados?",
+      "fuente": "Mercados",
+      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PdTQwNURLQVN1T0RETTY1OFNySno0bUNQWEl3eExOT3pUQTlucFJnTE5Pc2NzOGtjb1FhRHktS0xpV2w1N2czMWVQQ0EwdGNXM2ZJc2htdjNTNVNXa0p5LUhRUWc0eTg?oc=5"
     },
     {
       "area": "Motociclismo y mecánica",
-      "titulo": "Interpretación de cifras técnicas: potencia, par motor y asistencia",
-      "por_que": "Comprender cómo se traducen las especificaciones técnicas de un motor en rendimiento real entrena tu capacidad para analizar especificaciones complejas en cualquier disciplina.",
-      "explicacion": "Al analizar sistemas de propulsión avanzados (como los utilizados en movilidad eléctrica y e-bikes, usando tecnologías como los motores de buje o centrales), es común encontrar términos como potencia máxima, par motor (torque) en Nm y niveles de asistencia. El par motor define la fuerza de aceleración y la capacidad de superar pendientes desde parado, mientras que la potencia determina el rendimiento sostenido a altas revoluciones. Entender esta diferencia técnica permite evaluar objetivamente el comportamiento mecánico de un vehículo sin depender del marketing.",
-      "conexion": "Conectado con la evaluación técnica de maquinaria y sistemas productivos industriales.",
-      "pregunta": "¿Cuál es la diferencia práctica principal entre el par motor (torque) y la potencia bruta de un motor?",
-      "fuente": "TodoMountainBike",
+      "titulo": "Interpretación de cifras en motores: potencia, par motor y asistencia",
+      "por_que": "Entregar potencia y gestionar la energía bajo demanda es un principio físico aplicable tanto a la mecánica de vehículos como a la optimización de procesos industriales.",
+      "explicacion": "Al analizar las especificaciones técnicas de motores modernos (como los sistemas de asistencia en vehículos ligeros), es fundamental distinguir entre potencia nominal (la capacidad de trabajar rápido) y par motor o torque (la fuerza pura de giro para arrancar en cuestas o mover cargas pesadas). Un motor con alto par ofrece una respuesta contundente desde bajas revoluciones, priorizando la fuerza sobre la velocidad punta.",
+      "conexion": "Se conecta con la física aplicada y el rendimiento mecánico de cualquier sistema de propulsión.",
+      "pregunta": "Si un motor destaca por su alto par motor (torque) a bajas revoluciones, ¿qué ventaja práctica principal ofrece?",
+      "fuente": "Motociclismo",
       "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0tVdmVRN1B5UVRFbE1oeDRIczJyNjZTUkItWjBia1dQRXFyS0M1QlByMlZRb0c2bFFJV0oxdXk4dGZvMEZsNXlJQlBLdWFUUVo2TGdycUtoT3d1Yko1TFFhSlI5Yjh0SzluN1hzbmQta2RSMm5aaGFEbHdTbWRfSmdjMTZYWThIWWhvSXBQZG1zekJ6cUNKLXI4SF8zMlJ2Z1ZwdW52YUdETTF3UmJqQ1JEeGVXRVJTZzAwNW9zSWJQRkF4?oc=5"
     },
     {
       "area": "Cultura general",
-      "titulo": "El fenómeno cultural del Julmust en Suecia frente a las grandes marcas globales",
-      "por_que": "Ampliar la cultura general incluye entender cómo las tradiciones locales arraigadas resisten y compiten con la globalización comercial.",
-      "explicacion": "En Suecia, durante las fechas navideñas, un refresco tradicional llamado 'julmust' supera en ventas a gigantes globales como Coca-Cola. Este fenómeno cultural demuestra que las preferencias locales y la identidad arraigada pueden crear fosos protectores muy sólidos frente a multinacionales estandarizadas. Para un empresario, es un recordatorio fascinante de la fuerza que tienen la tradición y la pertenencia cultural en los hábitos de consumo.",
-      "conexion": "Conectado con el marketing identitario y la diferenciación de marca frente a competidores masivos.",
-      "pregunta": "¿Qué nos enseña el éxito del julmust sobre el valor de la identidad local frente a los productos globalizados?",
+      "titulo": "El mito y la realidad detrás de las desapariciones famosas: el caso de Agatha Christie",
+      "por_que": "Desarrollar una cultura general amplia incluye conocer episodios históricos y literarios clave que influyeron en la cultura popular y en la psicología social.",
+      "explicacion": "En diciembre de 1926, la célebre escritora Agatha Christie protagonizó una misteriosa desaparición de 11 días que desató una masiva búsqueda policial y una enorme atención mediática, convirtiéndose en un fenómeno social sin precedentes en la época británica. Más allá del morbo, el caso ilustra cómo la presión de la fama y las crisis personales pueden afectar profundamente a figuras públicas, transformando un drama privado en un acontecimiento histórico analizado durante décadas.",
+      "conexion": "Conecta con la historia de los medios de comunicación de masas y la psicología del rumor y la investigación.",
+      "pregunta": "¿Qué impacto principal tuvo la desaparición de Agatha Christie en el ámbito de la comunicación de su época?",
       "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQeFNGTmh6QTJhTHYxUDFVVndHT3gxRGV2ZEJTWFE0SldGVGV5X2ZXeHFoaV9Cc2VjeGlLVzBXQ2JWSWZFSDY2MXVoQmZ4d0gzWVpmdjRSLWlGWFhf0gFiQVVfeXFMTXpYRFhTbFE5aFFjNWR5czIxa1hYeXE3RHBVREIyeHNqcFc1bWItejlCSUJjRy1pNk42em9zeXBBWGxSdkJxMTJpaHRpNTdpRGdkc3d2NFF0Y000ekEtaU5WSlE?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYemd0OFR0YlJ6dVBuaUdpX0x4WXBoS0FyQWVvc2xYRjl5UUlOaDZsWGFub2liU1pidXcycWIycXFyWDRXbkRlcnlmaG1fVnlaSkJyeTRLOWRZbmlG0gFiQVVfeXFMTkM2SmtGbHVWdkxRb2dtaWZqTlFKdHhabTFHVnprTzhuc0gzZHYzTHZUc0d5VEFvR19PQU5LQzRJRGJ2YVBrc1FXS0VuWTI4TjM1UmlYWEpHd2dZeFViYU42SVE?oc=5"
     }
   ]
 }
