@@ -1,76 +1,76 @@
 {
   "titulo": "Briefing Diario de Aprendizaje de Pedro",
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-23",
   "items": [
     {
-      "area": "Direcci\u0033n empresarial",
-      "titulo": "El peligro de las inversiones masivas sin adaptaci\u0033n local",
-      "por_que": "Para entender c\u0026oacute;mo las grandes estrategias globales de expansi\u0026oacute;n pueden fracasar si no se entienden las din\u0026aacute;micas locales.",
-      "explicacion": "Analizando el contexto econ\u0026oacute;mico reciente en M\u0026eacute;xico con la Inversi\u0026oacute;n Extranjera Directa y los flujos globales, se observa que aunque el capital bruto ingresa, las nuevas inversiones productivas directas a veces se desaceleran. En la direcci\u0026oacute;n de una empresa, esto ense\u0026ntilde;a que tener recursos financieros no garantiza el \u0026eacute;xito si la adaptaci\u0026oacute;n operativa local y la integraci\u0026oacute;n de procesos fallan en el terreno.",
-      "conexion": "Se conecta con la gesti\u0026oacute;n de recursos y la asignaci\u0026oacute;n eficiente de capital.",
-      "pregunta": "\u0026iquest;Por qu\u0026eacute; el volumen alto de capital externo no siempre se traduce en un crecimiento operativo sostenible?",
-      "fuente": "U.S. Department of State (.gov)",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WYjZfUTNtR3QwSUMwc3M4NGZCdFl5b1ozczZwdDZCWnpCc0JSR01TcjhuM3IyMzI1SXJqR3pjSlRjMVpKQXNYNHl4TUs4VWpwdld0Ukl3SE84WDNfOE9XN1doRWxrQ0trOF9CQVlrOXd1Mk9tTm5OU1RSQQ?oc=5"
+      "area": "Dirección empresarial",
+      "titulo": "El peligro de la dependencia de grandes clientes y la recuperación de deudas",
+      "por_que": "Como directivo, entender cómo gestionar crisis de liquidez y cobrar cuentas pendientes de grandes corporaciones o empresas estatales es vital para la supervivencia financiera de tu propio negocio.",
+      "explicacion": "Recientemente, el magnate naviero venezolano Ruperti declaró que su detención ocurrió tras un intento de recuperar 610 millones de dólares adeudados por PDVSA. Este caso extremo ilustra un principio empresarial fundamental: el riesgo de concentración de clientes. Cuando una empresa depende excesivamente de un único gran pagador, especialmente en entornos volubles o estatales, pierde su poder de negociación y se expone a quiebras técnicas si los pagos se detienen. Para un empresario, diversificar la cartera de clientes no es solo una estrategia de ventas, es una póliza de gestión de riesgos.",
+      "conexion": "Se conecta directamente con la gestión de tesorería y el fondo de maniobra en economía.",
+      "pregunta": "¿Qué porcentaje máximo de tu facturación deberías evitar que provenga de un solo cliente para no comprometer tu viabilidad?",
+      "fuente": "Reuters",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUlhWTmI0RHVBR0swVk4xeEdJOHA1TVJQd3AxbUM4TXNVZ0s1ejdIeTN1SkN4M2hjcWI4dE45WUNSLW1SNXdYSGJFZk13N3VubVJHYlBoSXF5WVRsLXN0dmxlUnlDS0ppUi0wWEpDV0MwYmZ5YzNMTmU0WUZiZl85Q2ZyR1VYM2xMRmZnbE9CNEY3MVlvX21EdkxYZzJTVWlmRmdReERnUEdXWnRVdVJiMFlfZkxjS0ctRzMxV3pEd3VKMjI3c21LYklhM0VDZw?oc=5"
     },
     {
-      "area": "Automatizaci\u0033n",
-      "titulo": "El impacto y las reglas del juego que imponen los gigantes de la IA",
-      "por_que": "Como directivo, debes entender c\u0026oacute;mo las restricciones regulatorias y tecnol\u0026oacute;gicas sobre la infraestructura cr\u0026iacute;tica afectan la escalabilidad de tus herramientas.",
-      "explicacion": "Recientemente, el Congreso de EE.UU. aprob\u0026oacute; nuevas restricciones estrictas sobre la exportaci\u0026oacute;n de chips avanzados y tecnolog\u0026iacute;as de IA, generando tensiones globales. En el \u0026aacute;mbito de la automatizaci\u0026oacute;n empresarial, esto demuestra que la dependencia de proveedores externos o de hardware propietario expone a las empresas a riesgos geopol\u0026iacute;ticos y regulatorios que pueden cortar el acceso a tecnolog\u0026iacute;as clave de un d\u0026iacute;a para otro.",
-      "conexion": "Conecta la automatizaci\u0026oacute;n con la gesti\u0026oacute;n de riesgos de la cadena de suministro tecnol\u0026oacute;gica.",
-      "pregunta": "\u0026iquest;De qu\u0026eacute; manera una restricci\u0026oacute;n externa de hardware puede frenar los proyectos de automatizaci\u0026oacute;n de una empresa?",
+      "area": "Automatización",
+      "titulo": "El sesgo de automatización: cuando confiar ciegamente en la tecnología es un riesgo",
+      "por_que": "A medida que implementes más sistemas automatizados e inteligencia artificial en tu empresa, tú y tu equipo debéis mantener el pensamiento crítico para no asumir que la máquina siempre tiene la razón.",
+      "explicacion": "Un estudio reciente publicado por investigadores de la Universidad de Granada reveló que los profesionales, en este caso médicos, tienden a aceptar recomendaciones incorrectas emitidas por sistemas de inteligencia artificial simplemente por venir de una fuente tecnológica. En dirección de empresas, esto se conoce como sesgo de automatización. Ocurre cuando los operarios o directivos delegan el juicio crítico en el software. Automatizar procesos operativos es excelente, pero la supervisión humana y la validación final nunca deben eliminarse.",
+      "conexion": "Se relaciona con la gestión de equipos y la necesidad de capacitar al personal en auditoría de procesos digitales.",
+      "pregunta": "¿Qué es el sesgo de automatización y por qué puede ser peligroso en la toma de decisiones empresariales?",
+      "fuente": "Canal UGR",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM055WE9IQjBaTzFWVjBNaEdqaEFJZGhWUWxGNUpUb3NOUkxqZ0Q1d0VJQUsyX1gtX2pTNjhTbi1KTUJudFR3MnNXZmFvTzM1MWk2bGJKazAzVWlMdGJLLXZtaXJVN3U0OU42RnM5d2g4d2twVWgxMkpucFctMnphbTg1bXRPcmFGRDlmRUJqOFM5a0tsbWxxYVhNaVhBVm9pRXlCZ19UMVlELVZvZUVlcW45WWVkb2VXWHZNUmJFaGVlMXF5VzkwTmwtYw?oc=5"
+    },
+    {
+      "area": "Gestión de equipos",
+      "titulo": "Resiliencia operativa y el concepto de 'La guerra de todo el pueblo'",
+      "por_que": "Para liderar equipos bajo presión, es útil estudiar cómo las organizaciones altamente descentralizadas logran mantener la cohesión y la continuidad operativa ante crisis severas.",
+      "explicacion": "Analizando estrategias de resistencia prolongada estudiadas recientemente por medios como la BBC en contextos geopolíticos extremos, destaca el principio de la descentralización absoluta y la preparación de cada célula para operar de forma autónoma. En la gestión de equipos, depender de un único líder o de un proceso centralizado convierte a la organización en frágil. Fomentar la polivalencia, la toma de decisiones en el nivel operativo y la auto-organización asegura que el equipo no se paralice cuando surge un imprevisto grave.",
+      "conexion": "Conecta con la dirección de empresas y la teoría de organizaciones antifrágiles.",
+      "pregunta": "¿Por qué la descentralización de tareas y la polivalencia protegen a un equipo frente a una crisis?",
       "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcktnaEd4anV3YzVwc0Vzb0ExOVU2N0pVY0hqZXJCbUtaZGY1TmhWaVpSc3pPS2l5VjQ2YThUZTllUGZndWpsbkxqWGVZTDRhVzRCTFdwWXJQbHJL0gFiQVVfeXFMT2ptZTJSSkRBX1laa19PTWVsbkIzdDdzNENRSmhsLWhMckdnWi1YOV9NMXVRMFJScnMySkd6azJYSjc2cTJndUllbk9rSWNGeURia1I5Y05ONlUxUHd2cFlzcUE?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04QVJMQ1JCbWVHc2VpNnVHa3JfYTMwSEVoOFU5amFhcUdHTDhuUXluU2sxY0NWdWhuVTFsVFVWLUNQbmFNM3QxTk5aWnRVT0Ewd1MtSzAwclFfWWZX0gFiQVVfeXFMTUxsbi1mQm5JbjFjeDRKamJPdi1zLTg4SmFyT1hzbW5UTFJGVHpXNDZNWjQ4Q2dPcjBDdFlLX3AxN2EzOUI1VV9mc3FBbmI1WDUwSVZ6UXYyLVFxSnp5UzRLcGc?oc=5"
     },
     {
-      "area": "Gesti\u0026oacute;n de equipos",
-      "titulo": "La responsabilidad legal y el peso de las decisiones directivas",
-      "por_que": "Para comprender que un liderazgo deficiente o negligente en la supervisi\u0026oacute;n de profesionales tiene consecuencias graves directas e indirectas.",
-      "explicacion": "La condena a varios miembros del equipo m\u0026eacute;dico por la muerte de Diego Maradona ilustra c\u0026oacute;mo la negligencia compartida y la falta de protocolos estrictos de control de calidad y cuidado en equipos de alto rendimiento terminan en responsabilidades legales severas. Para un l\u0026iacute;der, esto subraya la importancia de establecer marcos de rendici\u0026oacute;n de cuentas claros y supervisar aut\u0026eacute;nticamente los procesos est\u0026aacute;ndar, evitando delegar a ciegas.",
-      "conexion": "Se relaciona con el concepto de gobernanza interna y la responsabilidad fiduciaria del l\u0026iacute;der.",
-      "pregunta": "\u0026iquest;Por qu\u0026eacute; un directivo nunca debe delegar por completo la supervisi\u0026oacute;n de tareas cr\u0026iacute;ticas a un especialista?",
-      "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKbHJuWWxNblFuVGQtUXNVVWhLZ29BWW1kdFRPVi04WENPb2h2SW1QeDR2X3V3TzZ4cklfV2JNcG1yNTN2ZXI3YVBzZWRpaTBKdXR5enkxc0JveFNE0gFiQVVfeXFMUHBrbmQ4anZXY1hWb3FVcUJkRXJXLUNEaDNfbWxpLXBhZ05JenplV2VKS1ljemIyMDd2QVp0NFZiM09SWlJEcGt1VjVNX3dyS1UtZ2QyR2p5TkdqaEQxNXlIc0E?oc=5"
-    },
-    {
-      "area": "Econom\u0026iacute;a",
-      "titulo": "La recuperaci\u0026oacute;n de credibilidad de los bancos centrales frente a la inflaci\u0026oacute;n",
-      "por_que": "Para entender c\u0026oacute;mo las decisiones monetarias de las grandes potencias influyen en los costos de financiamiento global de tu negocio.",
-      "explicacion": "An\u0026aacute;lisis recientes sobre la Reserva Federal indican que est\u0026aacute; recuperando su credibilidad como entidad combativa contra la inflaci\u0026oacute;n, aunque persisten temores de un posible exceso de correcci\u0026oacute;n que ralentice la econom\u0026iacute;a. En econom\u0026iacute;a, la credibilidad de un banco central es vital: si los agentes econ\u0026oacute;micos creen que mantendr\u0026aacute;n la inflaci\u0026oacute;n bajo control, ajustan sus expectativas de precios y salarios a la baja, estabilizando los mercados.",
-      "conexion": "Se conecta con las tasas de inter\u0026eacute;s y el costo del dinero para las pymes.",
-      "pregunta": "\u0026iquest;Por qu\u0026eacute; la credibilidad de un banco central es tan importante para influir en la econom\u0026iacute;a real m\u0026aacute{s} all\u0026aacute; de las tasas?",
-      "fuente": "Econom\u0026iacute;a",
+      "area": "Economía",
+      "titulo": "Credibilidad de los Bancos Centrales y la gestión de expectativas inflacionarias",
+      "por_que": "Los tipos de interés y la inflación dictan el coste de financiación de tus proyectos y el poder adquisitivo de tus clientes. Entender cómo actúan los bancos centrales te ayuda a anticipar ciclos económicos.",
+      "explicacion": "Analistas financieros señalan que los bancos centrales están recuperando credibilidad como 'luchadores contra la inflación', aunque persisten temores sobre una posible sobrecorrección que ralentice demasiado la economía. En economía, la inflación no solo depende de los costes reales, sino de las expectativas de los consumidores y empresarios. Si el mercado confía en que el banco central mantendrá los precios estables, las conductas económicas se moderan. Si se pierde esa confianza, se desata una espiral de subidas preventivas de precios.",
+      "conexion": "Conecta directamente con la política monetaria y los mercados financieros.",
+      "pregunta": "¿Por qué las expectativas de los consumidores y empresarios juegan un papel tan crítico en el control de la inflación?",
+      "fuente": "Economía",
       "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUURnUG8wVnRyRll0OXc4R3A2c0d5NG9DXzBJT2RhWjFIVjNXUWFid3JiVjRMUHNZSktKVVBiYUhla21fZkY3MHFWMDYxSDhVN1Q0Q1FDVF9JX1RKdHgyTXZBd0pPNHBRVnZFS2xxakktUElYOGpBRVJTYXI0dWtYMHRxS2tzc0d5VktnT1pDTHhSRkN6VGdiN1FnREpnNTAwN3ZCVlBJclVzYi1LY283bFFVb3ZaaTh0SlpzQ2s5R01pdHBtSUVrQl94YnpTZjdHTGZtMjFhUzZEa283dUJ2ek5kUUhmR0dwWk5XYm9mby1ZalVFMXRNYmI0d0Q1TDlUekFoTQ?oc=5"
     },
     {
       "area": "Bolsa y mercados financieros",
-      "titulo": "El debate sobre la apertura de los mercados burs\u0026aacute;tiles 24/7",
-      "por_que": "Para comprender c\u0026oacute;mo la evoluci\u0026oacute;n estructural de los mercados financieros y la tecnolog\u0026iacute;a modifican el comportamiento de los inversores minoristas.",
-      "explicacion": "El Foro Econ\u0026oacute;mico Mundial ha analizado el impacto potencial de un mercado de operaciones abierto las 24 horas del d\u0026iacute;a, los 7 d\u0026iacute;as de la semana. Tradicionalmente, los mercados cerraban para permitir la digesti\u0026oacute;n de la informaci\u0026oacute;n y reducir la volatilidad nocturna. Pasar a un entorno continuo cambia la liquidez, incrementa los riesgos de reacciones impulsivas ante noticias de madrugada y altera las estrategias de gesti\u0026oacute;n de riesgo para cualquier inversor.",
-      "conexion": "Conecta la digitalizaci\u0026oacute;n financiera con la psicolog\u0026iacute;a del inversor y la gesti\u0026oacute;n del riesgo temporal.",
-      "pregunta": "\u0026iquest;Qu\u0026eacute; implicaciones tiene para la estabilidad de precios que un mercado opere sin interrupciones nocturnas?",
+      "titulo": "La evolución hacia los mercados privados y su impacto en el inversor minorista",
+      "por_que": "Comprender la diferencia entre mercados públicos (bolsa tradicional) y mercados privados amplía tu visión sobre dónde se financian las grandes empresas antes de salir a la luz pública.",
+      "explicacion": "Informes recientes de plataformas financieras explican cómo los mercados privados (capital riesgo, deuda privada) se están abriendo paulatinamente a inversores no institucionales. Tradicionalmente, las empresas permanecían privadas durante muchísimas más etapas de su crecimiento, captando grandes valoraciones lejos del escrutinio de la bolsa pública. Entender esta dinámica ayuda a comprender que la bolsa tradicional representa solo una parte de la financiación empresarial global.",
+      "conexion": "Se conecta con la economía corporativa y las vías de financiación para startups y empresas en crecimiento.",
+      "pregunta": "¿Qué diferencia principal existe entre una empresa que cotiza en bolsa pública y una que se financia en mercados privados?",
       "fuente": "Mercados",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2RqTV9uMW1KZVN3Z21UUzlGdzZiUC1VNi1VcXdTcEpUcTJubkUyUnZ4SUxLUG1Jak5vdnp5U2JVVGduVmxsazNyV2l4aklvTDk2OG5yTG1TRU13VnBoU0p0TURyN0tNVUpaZkFqWEljTEcxbDhWRHd2TktBSm1tVmVQVFR4cnZhTThkaldpRWg4c1NQQ1ZzMkszeW1ENDRMbGxwR2pGenY0Y1JTS0o0RDMtSVc3cEtJWDN1WUFhLW0?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PdTQwNURLQVN1T0RETTY1OFNySno0bUNQWEl3eExOT3pUQTlucFJnTE5Pc2NzOGtjb1FhRHktS0xpV2w1N2czMWVQQ0EwdGNXM2ZJc2htdjNTNVNXa0p5LUhRUWc0eTg?oc=5"
     },
     {
-      "area": "Motociclismo y mec\u0026aacute;nica",
-      "titulo": "Interpretando los datos de potencia, par motor y asistencia en sistemas el\u0026eacute;ctricos",
-      "por_que": "Para dominar los fundamentos mec\u0026aacute;nicos y el\u0026eacute;ctricos que rigen el rendimiento de los motores actuales, mejorando tu criterio t\u0026eacute;cnico.",
-      "explicacion": "Al analizar cat\u0026aacute;logos t\u0026eacute;cnicos recientes de motores y bicicletas asistidas (como los sistemas de buje o centrales), es f\u0026aacute;cil confundir potencia en vatios con par motor en Nm. El par motor mide la fuerza de giro instant\u0026aacute;nea \u0026mdash;crucial para arrancar en pendientes o acelerar desde cero\u0026mdash;, mientras que la potencia indica la capacidad de mantener trabajo a altas revoluciones. Entender esta distinci\u0026oacute;n permite evaluar con precision ingenieril el comportamiento real de cualquier propulsor.",
-      "conexion": "Se conecta con la f\u0026iacute;sica de la transmisi\u0026oacute;n de fuerza y la eficiencia mec\u0026aacute;nica.",
-      "pregunta": "\u0026iquest;Cu\u0026aacute;l es la diferencia pr\u0026aacute;ctica entre un motor con un par motor (Nm) alto y uno con una potencia nominal alta?",
+      "area": "Motociclismo y mecánica",
+      "titulo": "Interpretación técnica del par motor y la potencia en sistemas de asistencia eléctrica",
+      "por_que": "Aunque los datos provengan del sector de las e-bikes, comprender la física básica del par motor (Nm) y la potencia (W) te otorga una base técnica aplicable a cualquier motor térmico o eléctrico.",
+      "explicacion": "Los análisis técnicos sobre motores auxiliares (como los sistemas de buje o centrales de marcas como Mahle o Bosch) enfatizan la diferencia entre par motor y potencia máxima. El par motor (medido en Newton-metro, Nm) representa la fuerza de giro y la capacidad de aceleración desde parado o en pendientes pronunciadas, mientras que la potencia (vatios, W) mide el trabajo realizado por unidad de tiempo a altas revoluciones. Para alguien con conocimientos básicos de mecánica, entender esto permite ver que un motor con gran par ofrece arrancadas más contundentes, ideal para cargas pesadas o arrancadas en cuesta.",
+      "conexion": "Conecta con la física aplicada y la ingeniería mecánica básica.",
+      "pregunta": "Si un motor destaca por su alto par motor (Nm) en lugar de sus vatios de potencia máxima, ¿en qué situación práctica se nota más esa ventaja?",
       "fuente": "Motociclismo",
       "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0tVdmVRN1B5UVRFbE1oeDRIczJyNjZTUkItWjBia1dQRXFyS0M1QlByMlZRb0c2bFFJV0oxdXk4dGZvMEZsNXlJQlBLdWFUUVo2TGdycUtoT3d1Yko1TFFhSlI5Yjh0SzluN1hzbmQta2RSMm5aaGFEbHdTbWRfSmdjMTZYWThIWWhvSXBQZG1zekJ6cUNKLXI4SF8zMlJ2Z1ZwdW52YUdETTF3UmJqQ1JEeGVXRVJTZzAwNW9zSWJQRkF4?oc=5"
     },
     {
       "area": "Cultura general",
-      "titulo": "El intercambio cultural en la panader\u0026iacute;a global y su ra\u0026iacute;z agr\u0026iacute;cola",
-      "por_que": "Para ampliar tu cultura general comprendiendo c\u0026oacute;mo las tradiciones locales y los granos originarios transforman la gastronom\u0026iacute;a mundial.",
-      "explicacion": "Recientes reportajes culturales de la BBC exploran c\u0026oacute;mo panaderos extranjeros han estudiado las m\u0026eacute;tricas y t\u0026eacute;cnicas de la panader\u0026iacute;a en M\u0026eacute;xico, un pa\u0026iacute;s profundamente cimentado en la historia del ma\u0026iacute;z. Este mestizaje culinario demuestra c\u0026oacute;mo la adaptaci\u0026oacute;n de insumos aut\u0026oacute;ctonos (como el ma\u0026iacute;z y sus procesos de nixtamalizaci\u0026oacute;n) se cruza con t\u0026eacute;cnicas europeas de panader\u0026iacute;a, generando una rica diversidad cultural que trasciende fronteras.",
-      "conexion": "Conecta la historia de la agricultura mesoamericana con la evoluci\u0026oacute;n de la industria alimentaria moderna.",
-      "pregunta": "\u0026iquest;Qu\u0026eacute; proceso tradicional mesoamericano es fundamental para aprovechar nutricionalmente el ma\u0026iacute;z?",
-      "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBVWZ1bU95QlhIXy0zcGp5WnBmWmJRMEFNRG5VZWdfOUlFMTdlbDFHSmxzdWdWbjVGNHJwNXVZT0dKbDllSzFJYnFFb3l4WXMyODNOazh0SEZFZmtE0gFiQVVfeXFMUFk5WnJhQ1BjMG52QzIxN3lVd3lHRE5nbEpDTjZOSzlZYzVOSVNPZC13MHdLS2E1WDFzMlZKMFE3bkctaGhjUVMydXNhWVJEZXVkbUx5SlExdjFrV25nNW55QWc?oc=5"
+      "titulo": "El legado del arquetipo del antihéroe en el cine a través de la figura de Clint Eastwood",
+      "por_que": "Desarrollar cultura general incluye comprender las corrientes artísticas y los cambios culturales que han definido el siglo XX y su influencia en la psicología social.",
+      "explicacion": "Ante el fallecimiento a los 96 años de Clint Eastwood, recordado por su prolífica carrera como actor y director galardonado con múltiples Óscar, vale la pena reflexionar sobre la evolución del arquetipo cinematográfico que ayudó a popularizar. Eastwood rompió con el héroe clásico de moral impoluta introduciendo personajes complejos, pragmáticos y moralmente ambiguos (el 'antihéroe'). Este cambio reflejó una transformación en la mentalidad occidental hacia una visión más cínica, realista y profunda de la autoridad y la justicia.",
+      "conexion": "Conecta con la historia del arte, la sociología y la evolución de los valores culturales contemporáneos.",
+      "pregunta": "¿Qué aportó el arquetipo del 'antihéroe' interpretado por figuras como Clint Eastwood frente al héroe tradicional del cine clásico?",
+      "fuente": "AP News",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2Vra3dGcDU3QWtHOVd6b2xQZllwOXowdWs0UHE4d3ZOTXZJaXhhc0hyNGNQSlBYLWEtejhSN2ZRTlBualJhTXo2OFl1MXdFWENNQmFaWFV4Z3h6dkFHcDJuMjdxdHN6b2tweWItdUhSU3FzUWJMTEYwVmk0R0IyTTJPNkkwTkNpVmp6aWttVjhsUzZTMm9TRQ?oc=5"
     }
   ]
 }
