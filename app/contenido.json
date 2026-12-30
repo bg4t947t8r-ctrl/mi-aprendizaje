@@ -1,76 +1,76 @@
 {
-  "titulo": "Briefing Personal de Aprendizaje para Pedro",
-  "fecha": "2026-12-29",
+  "titulo": "Briefing Diario de Aprendizaje de Pedro",
+  "fecha": "2026-12-30",
   "items": [
     {
       "area": "Dirección empresarial",
-      "titulo": "Estrategias de negociación y recuperación de activos corporativos",
-      "por_que": "Como empresario, entender cómo gestionar disputas financieras complejas y la recuperación de deudas de grandes entidades es clave para proteger el flujo de caja.",
-      "explicacion": "Recientemente, el magnate naviero venezolano Ruperti declaró que su detención estuvo relacionada con un intento de recuperar 610 millones de dólares adeudados por PDVSA. Desde el punto de vista de la dirección empresarial, esto ilustra los riesgos extremos de concentrar el riesgo de contraparte en un solo gran cliente, especialmente en entornos estatales inestables. Un buen directivo debe diversificar el riesgo comercial y establecer planes de contingencia legales rigurosos antes de que una cuenta por cobrar se convierta en una amenaza existencial para la empresa.",
-      "conexion": "Se conecta con la gestión de riesgos financieros y la importancia de la diversificación en el modelo de negocio.",
-      "pregunta": "¿Qué mecanismo preventivo se debió haber utilizado para evitar una concentración peligrosa de cuentas por cobrar?",
+      "titulo": "La gestión del riesgo en contratos internacionales complejos",
+      "por_que": "Para entender cómo estructurar acuerdos comerciales en entornos geopolíticos volubles sin comprometer la viabilidad financiera de tu empresa.",
+      "explicacion": "Recientemente, la empresa New Stratus Energy aseguró participaciones mayoritarias en contratos petroleros en Venezuela, un movimiento que ilustra cómo operan las grandes corporaciones en países con marcos regulatorios y políticos altamente inestables. Para un director o empresario, la lección clave no es la industria petrolera, sino la evaluación del riesgo país y la diversificación contractual. Cuando firmas acuerdos en jurisdicciones complejas, debes contemplar escenarios de cambio drástico de reglas, bloqueos o rupturas diplomáticas. Una dirección empresarial sólida nunca asume que el contexto político actual permanecerá estático, sino que diseña cláusulas de salida, seguros de riesgo político y estructuras corporativas intermedias para proteger los activos de la compañía.",
+      "conexion": "Se conecta directamente con la economía internacional y las decisiones de política exterior que afectan las cadenas de suministro globales.",
+      "pregunta": "¿Qué mecanismo básico de protección contractual deberías considerar siempre al operar en un mercado con alta inestabilidad política?",
       "fuente": "Reuters",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUlhWTmI0RHVBR0swVk4xeEdJOHA1TVJQd3AxbUM4TXNVZ0s1ejdIeTN1SkN4M2hjcWI4dE45WUNSLW1SNXdYSGJFZk13N3VubVJHYlBoSXF5WVRsLXN0dmxlUnlDS0ppUi0wWEpDV0MwYmZ5YzNMTmU0WUZiZl85Q2ZyR1VYM2xMRmZnbE9CNEY3MVlvX21EdkxYZzJTVWlmRmdReERnUEdXWnRVdVJiMFlfZkxjS0ctRzMxV3pEd3VKMjI3c21LYklhM0VDZw?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5"
     },
     {
       "area": "Automatización",
-      "titulo": "El auge de la IA generativa y la adopción en pequeños negocios",
-      "por_que": "La automatización mediante IA ya no es exclusiva de corporaciones; entender cómo implementarla a pequeña escala te da una ventaja competitiva directa.",
-      "explicacion": "Iniciativas recientes en ciudades como Filadelfia muestran cómo pequeños empresarios están integrando la inteligencia artificial para optimizar procesos operativos básicos. Para un directivo de nivel medio-bajo en automatización, la lección no es programar algoritmos complejos, sino identificar cuellos de botella manuales en el negocio que puedan resolverse con herramientas de software estandarizadas, reduciendo costos operativos y liberando tiempo para tareas estratégicas.",
-      "conexion": "Conecta la innovación tecnológica con la eficiencia operativa y la reducción de costos en pymes.",
-      "pregunta": "¿Cuál es el primer paso práctico para identificar qué procesos automatizar en una empresa pequeña?",
-      "fuente": "Impacto Media",
-      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc2xwQ3BrbjNjRDkwUEFLd3daaUF1X0pQU0xmLWNUSEtRUGZEYThIMTNNWWlZdEU2QXloTDhzLXRraEZQNEVLRG5EdTBKMWJhbFlic0hLWklYUnVYbTQ0LWxNdmNxZmhIeGZ6OWlvREY5TFVETGQzRkRsNmhySWpPaVRvazZJc3ViUnlKX1QzY0E2NXZiNHZlUkhrMDZzUUVQN3JuY3NQQ2hyZVVXaTM3Vl8za1lqYktua0FCbmxqUDZ1cFozZDdWVzZSdUFjS1JmNWdiWmpVLWI3bnZITnF4UU5JajJfend1ZmRJ?oc=5"
+      "titulo": "Rendimiento y eficiencia: el dilema de escalar modelos sin sobredimensionar",
+      "por_que": "Porque en la automatización de procesos y sistemas tecnológicos, buscar más potencia a base de gastar más recursos suele ser un error de eficiencia.",
+      "explicacion": "En el ámbito tecnológico reciente, se han presentado avances como el modelo Ling-3.3-flash, diseñado para ofrecer un rendimiento significativamente superior (hasta 2,75 veces mayor) sin incrementar el tamaño del sistema base. En el mundo empresarial y de la automatización, esto nos enseña un principio fundamental de ingeniería de procesos: la optimización inteligente frente a la fuerza bruta. Muchos directivos cometen el error de intentar resolver cuellos de botella tecnológicos o operativos añadiendo más software complejo, más servidores o más personal, en lugar de optimizar la arquitectura existente. La verdadera automatización eficiente busca maximizar el rendimiento por unidad de recurso empleado, logrando que los flujos de trabajo sean más rápidos y ligeros sin inflar los costes operativos.",
+      "conexion": "Se relaciona con los principios de lean management aplicados al desarrollo de software y la infraestructura digital.",
+      "pregunta": "¿Por qué es preferible optimizar un proceso existente en lugar de simplemente añadir más recursos tecnológicos para resolver un cuello de botella?",
+      "fuente": "HackerNoon",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUJpM0FmN0NFdm5wYlR2Yk8wY0xlMGR3clhTaTBBbUZJQTV1UUotR1pfT3FUUnRqUUJETjZWWEVuZmNMcXlQVXNFcy1CMmpQaXlPVXhwZFVHVHA5aEZIWXR3cFNvSzE4Rmd6Tkl0TldCZkxjc3FGT09adTdYZ2cwRXAtXzZCOWdPcXlsbXBNTXBLNFJsTHJvQk93MU9UbzczUVcwUlhCWQ?oc=5"
     },
     {
       "area": "Gestión de equipos",
-      "titulo": "El liderazgo en tiempos de transformación tecnológica acelerada",
-      "por_que": "A medida que las herramientas cambian, el mayor reto de un director es alinear la mentalidad de su equipo hacia la adaptabilidad.",
-      "explicacion": "Con los recientes llamados de líderes tecnológicos como Sam Altman sobre los puntos de inflexión de la IA y la necesidad de regulación, las organizaciones enfrentan incertidumbre operativa. Como directivo, tu rol al gestionar equipos no es tener todas las respuestas técnicas, sino crear un entorno de seguridad psicológica donde la plantilla experimente, aprenda rápidamente y no tema al error derivado de la adopción de nuevas metodologías de trabajo.",
-      "conexion": "Se relaciona con la gestión del cambio organizacional y el desarrollo de culturas de aprendizaje continuo.",
-      "pregunta": "¿Cómo puede un líder fomentar la adaptabilidad en un equipo resistente al cambio tecnológico?",
-      "fuente": "AP News",
-      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDhMUXNCQ1UtZ3RHckprZlNjaGVnMHN6QVp0VS1Mb0VlZmpobnk4LVRTNHBEYkhNYXJIeXNDRzI4aXpJYXA2ZXo4ZE1yT0dDUWx6dm45aTNLQ3hDbDNxblAtaDl6dnpxRmVWOXVzTEh1cXdZSjEwWTExS3BxSk4walc2Mnh1aTBCMGZ5T1NzbW1fOGI1?oc=5"
+      "titulo": "La autocrítica pública y el liderazgo en momentos de crisis interna",
+      "por_que": "Para aprender cómo los altos cargos gestionan los errores y las declaraciones públicas desafortunadas que afectan la reputación de una organización.",
+      "explicacion": "Recientemente, el jefe de inteligencia artificial de Meta protagonizó una fuerte polémica tras realizar declaraciones desatinadas que obligaron a una disculpa pública inmediata. Este tipo de situaciones en el entorno corporativo ponen a prueba la gestión de equipos y la cultura de la empresa. Un líder no solo es responsable de los resultados técnicos, sino del tono y la cohesión cultural que transmite. Cuando un directivo comete un desliz público o fractura la confianza interna, la respuesta debe ser rápida, transparente y asumir la responsabilidad sin excusas. Demorar la corrección o minimizar el impacto erosiona la autoridad moral del líder y desmotiva profundamente a los equipos, quienes pierden la referencia de qué comportamientos son aceptables en la organización.",
+      "conexion": "Conecta con la inteligencia emocional directiva y la gestión de la comunicación de crisis en las empresas.",
+      "pregunta": "¿Cuál debe ser la primera reacción de un directivo ante un error de comunicación propio que afecta la imagen de su equipo?",
+      "fuente": "Infobae",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckppQ0lxbEJrNGc2ZTNOdUQyVElnbTRPZWVWQmV4MVlGYU9CaXdzNlV6NE4zMUUyeEhpMDhHb3Z5UGgxSjVnT3VOUDZMbUxZSzRPZTFxZE5MZE9sMVlCcUFMME5mRjF3S2hsaUFDWTJmQnRmUDQ2RWlKWnV6OTl0R3BBbHNGdUg2anV0eTZZUUttbHV1cWQxTkxmZjNhSEhtN253VHZ1YWVvZk5JZXF2MnVjVFVVUHpnNWh6U1lmWdIB2gFBVV95cUxQd3Q5aUNZUEk4UWx0Nzc0NWI1S1V0NVdDWEt3NTdKS0hWVUV6Qy1vNk5sdnBYUWRwZVlIOUpJS1pRbDlGYjQza2ZaUm9vQlNoVXJaS1BwMmlZZzdlcVZ0OUxVa0lJNTA3dWhkM0Z0eTkxbG9WNG91S2hUdTBkUjJXZ000eEVRZ2ZaVU1aRW9LMmJTMnhuNDVGSHJPZ0FHVFpQUWVvNk10QnQ1NFU5VXFxQ3FjcjZIVHVDVHFCTXRlT21UZnBGaDlISFpEVzBPWWFGc3hTZzRoY2Vsdw?oc=5"
     },
     {
       "area": "Economía",
-      "titulo": "Presiones inflacionarias y decisiones de los bancos centrales",
-      "por_que": "Comprender cómo operan las tasas de interés y la inflación te permite anticipar los costos de financiación y el comportamiento del consumidor.",
-      "explicacion": "Informes recientes sobre bancos centrales (como el de Canadá elevando tasas al 2.75% por riesgos inflacionarios) demuestran que las políticas monetarias reaccionan dinámicamente ante la falta de holgura económica. Para un empresario, entender este entorno macroeconómico es vital: cuando los bancos centrales endurecen la política monetaria, el crédito se encarece, lo que exige una gestión más estricta del capital de trabajo y una revisión cuidadosa de los márgenes de precios.",
-      "conexion": "Conecta la macroeconomía global con la planificación financiera y la estrategia de precios a nivel empresarial.",
-      "pregunta": "¿Qué efecto directo tiene una subida de tipos de interés sobre el capital de trabajo de una empresa?",
-      "fuente": "TradingView",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUEoyWmY2MU5FSnhUZW5jSEVQUUQ4SVBuSlMxVV9tZjA0M25zdkQzVHI0NGI2RmpldDlpb2lVR3ZDTjh2emFCMFp0WTFZcFBtMnBtUktWTDdrdFZfN3FydENObkFXbkdGR1hZRzlWVXJTakcxcjBWbVI3THA1ZmxGSmJJOUZYTzVTaVROb1hvUUJLXzNIZ0p2aWl2bWlRc1VMNVhaaUNMUUdiQld3MDJYaHVRQWhXTjU4eEsyeVJlbGVFektvUVA0bTNOeDNxcjU2MTFvWWFxNEJlSWF2N3VmNnRrS0VGZnBsMEE?oc=5"
+      "titulo": "El impacto de las expectativas sobre los tipos de interés y la inflación",
+      "por_que": "Para comprender cómo las decisiones y actas de los bancos centrales alteran el clima de inversión y la planificación financiera de las empresas.",
+      "explicacion": "Los mercados financieros y los analistas económicos vigilan estrechamente las expectativas sobre las actas de la Reserva Federal (Fed) y su postura restrictiva ante la inflación, tal como señalan los informes recientes de la economía global. En economía, las expectativas futuras suelen importar tanto o más que los datos actuales. Si las empresas y los consumidores anticipan que los tipos de interés se mantendrán elevados para frenar la subida de precios, ajustan su comportamiento: reducen la inversión a crédito, posponen expansiones y priorizan la liquidez. Como directivo, entender esta dinámica te permite anticipar ciclos de contracción en el mercado y proteger el capital de tu empresa antes de que la desaceleración golpee las ventas.",
+      "conexion": "Se conecta con la macroeconomía y la política monetaria que determina el coste de financiación para cualquier negocio.",
+      "pregunta": "¿Por qué las expectativas sobre las decisiones futuras de un banco central pueden modificar el comportamiento de las empresas en el presente?",
+      "fuente": "Economía",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSE5Qc2l1MDlXVmxMbzlaRFpORUJKbS1ISUtZYklBc0lBZzU5MnpWamdjY0EyVGxkMnV3WWFVclZqTXNuMlRabUpneGVJdXdydUJadHFWSXNKM0xpUWpIekRxUmxvc0lNRzhqV09HT24tTjNJUFdyWEtMQTREVE5SV1FxcnVIMndUeTdjZVIxakljcVhyV1hwZVlyNXpnQm9PbXdlS0QxeUlmbjNIUG90U0ZNaw?oc=5"
     },
     {
       "area": "Bolsa y mercados financieros",
-      "titulo": "La concentración del desarrollo tecnológico global en pocas potencias",
-      "por_que": "Analizar dónde se concentra el valor bursátil y tecnológico ayuda a comprender las tendencias globales de inversión a largo plazo.",
-      "explicacion": "Datos recientes de Statista revelan que Estados Unidos y China concentran 80 de los 89 modelos de inteligencia artificial más prominentes del mundo. En los mercados financieros, esto se traduce en una enorme concentración de capital y valoración en un grupo reducido de empresas tecnológicas globales. Para un inversor con nivel bajo, comprender esto enseña a mirar más allá de la especulación diaria y a entender cómo la concentración geográfica y sectorial de la innovación impulsa los grandes índices bursátiles.",
-      "conexion": "Vincula la geopolítica tecnológica con la concentración de capital en los mercados financieros globales.",
-      "pregunta": "¿Qué riesgo principal asume un inversor cuando un sector específico acapara la mayor parte de la capitalización de mercado?",
-      "fuente": "Revista Merca2.0",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdUpBaEpxMWRNSTNHY08wYXVfTzFJVmhKX01aWnI0NjlDYWhNN1c0bzhEbEVZQXM5eV90RXpEcGdCWXpRQ2l1aUV4SUZiVExDSHMyY1Q0VTh1djhnbVpaR0dPZTNJaTdaT3FLcmhRTW9qdFdBS216YjM4dGRaTUFFV3NIc2tXVXV6WHFnVE92YzJfWkFWNWFETmViZEpnNnJKWVJXZjJBUHE1Ykk1c1RjRGJPY1N1SDJiVkN1d2gyek4xc1FhUXBxcUV4azZhV2pTVFE?oc=5"
+      "titulo": "La expansión de la accesibilidad y la tokenización en los mercados bursátiles",
+      "por_que": "Para entender cómo la tecnología está transformando la infraestructura de negociación y abriendo el acceso a miles de nuevos activos financieros.",
+      "explicacion": "Recientemente, plataformas de corretaje y mercados como Bybit han expandido su oferta incorporando miles de acciones y fondos cotizados (ETFs) estadounidenses, sumándose a una tendencia más amplia de negociación continua y tokenización de activos impulsada por la tecnología. En los mercados financieros, la evolución hacia una operativa 24/7 y la fragmentación digital de los activos tradicionales cambia las reglas de juego para la liquidez y la formación de precios. Históricamente, la bolsa tenía horarios rígidos y barreras de entrada operativas muy altas; hoy, la digitalización democratiza el acceso pero también introduce nuevos riesgos de volatilidad fuera de las horas tradicionales de mercado, un fenómeno que los inversores deben estudiar con rigor.",
+      "conexion": "Se relaciona con la tecnología financiera (Fintech) y la evolución de los mercados privados y públicos.",
+      "pregunta": "¿Qué implicación principal tiene para la liquidez y la operativa que los mercados financieros avancen hacia un entorno de negociación continua?",
+      "fuente": "Mercados",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeWZuNzF5V1RhSG5VNGR3M0w5cFN2VjAyR2ItRUNPbkxhcE1KWVpXWGdQb2J0Si00UWJDREtGTVJmdzlzRTRlQTVmSUgweG5sR3VpSXQ2ZjlBN1dkN0o1RUEwQndMTmRGQ1JEbUI2TEQ2cHhtNlZYeHlBSTFDSU0xVTBFcTBweHZlbkFKNmNJMVV6dEh4M3pNZm9vSEdnX1RvbGttNmhRbmNBVERqODcybXQ0bjdHLVFRMGMwVnNKVHNIT2R0Z2liSGw2cjZWVGprdGM1blBrSm1fQTE2N1E?oc=5"
     },
     {
       "area": "Motociclismo y mecánica",
-      "titulo": "Cómo interpretar la potencia, el par motor y la asistencia en sistemas de propulsión",
-      "por_que": "Entregar potencia de forma eficiente y comprender las cifras mecánicas es fundamental para entender tanto vehículos de dos ruedas como maquinaria industrial.",
-      "explicacion": "Con la evolución de la industria hacia motores avanzados (como los desarrollos en e-bikes con sistemas Mahle o Polini que alcanzan cifras destacadas de par motor), es vital entender la diferencia entre potencia (vatios) y par motor (Nm). El par motor es la fuerza de giro que permite arrancar desde parado o subir una pendiente pronunciada con facilidad, mientras que la potencia determina la velocidad máxima que se puede mantener. Un buen entendimiento técnico de estas magnitudes evita confusiones comerciales al evaluar especificaciones mecánicas.",
-      "conexion": "Relaciona la física mecánica básica con la eficiencia de motores eléctricos y de combustión.",
-      "pregunta": "¿Cuál es la diferencia principal entre el par motor (Nm) y la potencia (vatios) al evaluar el rendimiento de un motor?",
-      "fuente": "TodoMountainBike",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0tVdmVRN1B5UVRFbE1oeDRIczJyNjZTUkItWjBia1dQRXFyS0M1QlByMlZRb0c2bFFJV0oxdXk4dGZvMEZsNXlJQlBLdWFUUVo2TGdycUtoT3d1Yko1TFFhSlI5Yjh0SzluN1hzbmQta2RSMm5aaGFEbHdTbWRfSmdjMTZYWThIWWhvSXBQZG1zekJ6cUNKLXI4SF8zMlJ2Z1ZwdW52YUdETTF3UmJqQ1JEeGVXRVJTZzAwNW9zSWJQRkF4?oc=5"
+      "titulo": "Motores de buje frente a motores centrales: anatomía de la asistencia eléctrica",
+      "por_que": "Para comprender los fundamentos mecánicos y de distribución de par en sistemas de propulsión asistida aplicados a vehículos ligeros y bicicletas.",
+      "explicacion": "En el sector de la movilidad ligera y las e-bikes, marcas de referencia como Bosch han introducido nuevos sistemas de motores de buje (hub drive), diversificándose respecto a los tradicionales motores situados en el eje pedalier. Para entender la mecánica básica, un motor integrado en el buje de la rueda aplica la fuerza directamente sobre esta, ofreciendo un diseño más minimalista y limpio, mientras que el motor central (mid-drive) transmite la fuerza a través de la cadena de la bicicleta, aprovechando las marchas del cambio para multiplicar su eficacia en cuestas empinadas. Conocer estas diferencias mecánicas ayuda a entender cómo se distribuye el esfuerzo, el desgaste de los componentes y la autonomía energética del vehículo.",
+      "conexion": "Conecta con los principios de transmisión de potencia y eficiencia mecánica aplicados a cualquier motor térmico o eléctrico.",
+      "pregunta": "¿Cuál es la principal diferencia funcional entre un motor de buje situado en la rueda y un motor ubicado en el eje central de un vehículo ligero?",
+      "fuente": "Motociclismo",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3MwMWx0TUJTTjFjYW5EOE1lY1lmVm91bm5NQk5YRzFFbWl6cTlWRTdrN2NWQy1MLTFaN2RGblFpZTdFcjZBak9rLU1RbjRYQXREV1lNWjJsSm00OW9lVnNrcTA4RG5FTnJiQ05pcDRqMHU2ZGQtVGRGRkNYN0R0dVpLRVNISGhwbFlyT0F4WGFIUjRxNDJqY05MYUItMk9JTWlfa1kyb0TSAbYBQVVfeXFMTmVnT0hPZEw5cWpMazE3Z1NGWEYtQ1hVSEluS3FlSDdpNTRTVF9Jd1JORWVTSTlua1pWSVk5R08xSkxSZzZLVk81RTNJMFhjbU9KTjlxeEVVWW5LMHAybHFINDBHS09tbkJKQzJPeTRKdDZvQ3hzTm11bWNBNmxYNHJRV3lPWWhmd0hjSmJwY29QM1Q1czRfRDFHQ3BvV0xyVWRYZm9GLWhaaXhrYUl2R1JIN0VSNnc?oc=5"
     },
     {
       "area": "Cultura general",
-      "titulo": "Geopolítica y los límites de la proyección de poder en América Latina",
-      "por_que": "Desarrollar una cultura general amplia permite entender los acontecimientos internacionales más allá de los titulares sensacionalistas.",
-      "explicacion": "Los recientes acontecimientos en torno a las tensiones y operaciones de Estados Unidos en Cuba y las comparaciones analíticas con el caso de Venezuela ponen de relieve un concepto histórico fundamental: la asimetría de poder y la doctrina de influencia regional. Analistas internacionales señalan que replicar estrategias de intervención o presión de un país a otro rara vez funciona de forma idéntica debido a las particularidades institucionales, sociales y económicas internas de cada nación. Comprender esto dota al individuo de un pensamiento crítico frente a las noticias internacionales complejas.",
-      "conexion": "Conecta la historia política contemporánea con las relaciones internacionales y el análisis de riesgos geopolíticos.",
-      "pregunta": "¿Por qué un modelo de intervención o presión política exitoso en un país puede fracasar al aplicarse en otro con aparente similitud?",
+      "titulo": "El mito de la infalibilidad técnica y el análisis crítico de los grandes fraudes corporativos",
+      "por_que": "Para desarrollar una mirada crítica ante los fenómenos mediáticos de supuesta innovación radical que terminan siendo fraudes masivos.",
+      "explicacion": "El impacto cultural y cinematográfico de documentales recientes sobre casos sonados de engaño empresarial, como el de Elizabeth Holmes, demuestra la fascinación de la sociedad por las narrativas de 'genios incomprendidos' que prometen revolucionar la ciencia. A nivel de cultura general y pensamiento crítico, estudiar estos casos es vital para entender los sesgos cognitivos colectivos: el sesgo de autoridad, el efecto halo y la suspensión del escepticismo cuando una historia suena demasiado atractiva. Cultivar una cultura amplia implica no dejarse deslumbrar por discursos grandilocuentes y aprender a exigir evidencias contrastables y auditorías rigurosas en cualquier ámbito de la vida y los negocios.",
+      "conexion": "Se conecta con la historia de las burbujas financieras y la psicología de masas en los mercados y la ciencia.",
+      "pregunta": "¿Qué sesgo cognitivo suele explotar un fraude corporativo para convencer a inversores y medios de comunicación sin presentar pruebas técnicas reales?",
       "fuente": "BBC",
-      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoc283ZDVhLTdJTFhtUnlHMW5KaVRFVXpfQzlibW1Qb3ZiQ1FaMDVxa0gwZXFIWkpDRDUwQllRNFF5X0R4enM4YkdiSE1QOGMxNHMyeVFaTG5sdUNz0gFiQVVfeXFMUFVwLXY3UlVhRExMZFpYVEZLZFN0X1BLeDJ6dk95RkhhWGxRTTVJSTFGSU5MaUxfTkRiRXdMUWVkcldCVHJOTmFaSjR0MjVoMWFZT3ZBWEhwUkEyMmFybXl0dmc?oc=5"
+      "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5abVh6Y3NraFA4bjV1WkNJOGlZbWJxcklBejEzc3BuWmFqR3RTMkJ1VTRkTDlud1NNX1FBcVhZLXBfeFBob0w2SERTSGJXdGdmelhxNXJwUHp2Mjht0gFiQVVfeXFMTXRnME50dmtFOEJmQUE5QWdtN0xkcFN1TTBRVVBIUjVSWk0zMHNUTVZUT2dXUE1fUHFHeE5sVk9DeVFPRXZ2aG9XNUpTWUtENXZ6dExPa3F5X2h0U0tLalFXdEE?oc=5"
     }
   ]
 }
